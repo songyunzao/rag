@@ -1,0 +1,16 @@
+.venv/
+.idea/
+storage/
+.env
+.env.*
+!.env.example
+/docs/立项资料/
+__pycache__/
+.pytest_cache/
+*.pyc
+frontend/node_modules/
+prisma/node_modules/
+frontend/dist/
+*.tsbuildinfo
+*.log
+.test-artifacts/

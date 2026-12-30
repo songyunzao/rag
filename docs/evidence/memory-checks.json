@@ -1,0 +1,58 @@
+{
+  "same_id": true,
+  "duplicate_kept_timestamp": true,
+  "changed": [
+    "我希望回答先给结论",
+    "我希望回答先给结论",
+    "我希望回答分点说明"
+  ],
+  "vector_size": 1024,
+  "payload_fields": [
+    "content",
+    "owner",
+    "source_session_id",
+    "state",
+    "type",
+    "updated_at"
+  ],
+  "guard_preference": [
+    false,
+    false,
+    true
+  ],
+  "guard_followup": {
+    "question": "那半年呢？",
+    "query": "数学 价格 那半年卡呢？",
+    "answer": "星桥数学半年卡的商品编号是 SQ-M06，售价 210 元。 [1]\n\n半年卡自激活日起有效 180 天，按天数计算有效期。 [1]\n\n半年卡可以看数学录播课，不含月度答疑，也不含纸质材料。 [1]",
+    "mode": "cloud",
+    "ms": 3775.1,
+    "memory": {
+      "recent_turns": 2,
+      "tokens": 184,
+      "summarized": false,
+      "saved": 0,
+      "recalled": 1,
+      "warning": ""
+    },
+    "warning": "",
+    "sources": [
+      "星桥学堂数学课程卡（虚构教学案例） / 数学半年卡的价格和权益"
+    ],
+    "trace": {
+      "vector_store": "qdrant",
+      "rerank_status": "skipped",
+      "rerank_calls": 0,
+      "query_cache": "hit"
+    }
+  },
+  "short_store": {
+    "type": "list",
+    "list_length": 3,
+    "ttl_seconds": 86400
+  },
+  "on_duplicate": "本轮已经保存，请勿重复提交。",
+  "after_delete": {
+    "items": 0,
+    "redis_exists": 0
+  }
+}

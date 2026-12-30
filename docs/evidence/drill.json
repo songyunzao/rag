@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-24T06:44:31.746267+00:00",
+  "project": "edumind-qa",
+  "embedding": "fixture-2d",
+  "probes": [
+    {
+      "step": "ok",
+      "ask": 200,
+      "document_store": "mysql",
+      "query_cache": "miss",
+      "vector_store": "qdrant",
+      "indexed_points": 0,
+      "warning": false
+    },
+    {
+      "step": "warm",
+      "ask": 200,
+      "document_store": "mysql",
+      "query_cache": "hit",
+      "vector_store": "qdrant",
+      "indexed_points": 0,
+      "warning": false
+    },
+    {
+      "step": "qdrant_down",
+      "ask": 200,
+      "document_store": "mysql",
+      "query_cache": "hit",
+      "vector_store": "local",
+      "indexed_points": 0,
+      "index_fallback": true,
+      "warning": true
+    },
+    {
+      "step": "qdrant_up",
+      "ask": 200,
+      "document_store": "mysql",
+      "query_cache": "hit",
+      "vector_store": "qdrant",
+      "indexed_points": 0,
+      "warning": false
+    },
+    {
+      "step": "redis_down",
+      "ask": 200,
+      "document_store": "mysql",
+      "query_cache": "error",
+      "vector_store": "qdrant",
+      "indexed_points": 0,
+      "warning": false
+    },
+    {
+      "step": "recovered",
+      "ask": 200,
+      "document_store": "mysql",
+      "query_cache": "miss",
+      "vector_store": "qdrant",
+      "indexed_points": 0,
+      "warning": false
+    },
+    {
+      "step": "mysql_down",
+      "ask": 503,
+      "compare": 503,
+      "documents": 503
+    },
+    {
+      "step": "mysql_up",
+      "ask": 200,
+      "document_store": "mysql",
+      "query_cache": "hit",
+      "vector_store": "qdrant",
+      "indexed_points": 0,
+      "warning": false
+    }
+  ]
+}

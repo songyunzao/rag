@@ -1,0 +1,110 @@
+name: edumind
+services:
+  # 仅首次生成随机口令，重启保留。应用看不到 root 卷。
+  credentials:
+    image: python:3.13-slim
+    network_mode: none
+    volumes:
+      - db_root:/root-secret
+      - db_app:/app-secret
+    command:
+      - python
+      - -c
+      - |
+        import os, secrets
+        from pathlib import Path
+        for f in (Path('/root-secret/root_password'), Path('/app-secret/db_password')):
+            if not f.exists():
+                temp = f.with_suffix('.tmp')
+                temp.write_text(secrets.token_hex(32), encoding='ascii')
+                temp.chmod(0o444)
+                os.replace(temp, f)
+            if len(f.read_text().strip()) != 64:
+                raise RuntimeError("Check EduMind database secret volume")
+
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    depends_on:
+      credentials:
+        condition: service_completed_successfully
+    environment:
+      MYSQL_DATABASE: edumind
+      MYSQL_USER: edumind
+      MYSQL_PASSWORD_FILE: /run/edumind/db_password
+      MYSQL_ROOT_PASSWORD_FILE: /run/root-secret/root_password
+      MYSQL_ROOT_HOST: localhost
+    volumes:
+      - db_data:/var/lib/mysql
+      - db_root:/run/root-secret:ro
+      - db_app:/run/edumind:ro
+    networks: [data]
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=$$(cat /run/edumind/db_password) mysql -h127.0.0.1 -uedumind edumind -e 'SELECT 1' >/dev/null"]
+      interval: 5s
+      timeout: 4s
+      retries: 25
+      start_period: 20s
+
+  migrate:
+    image: edumind-migrate:local
+    build: ./prisma
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks: [data]
+    volumes:
+      - db_app:/run/edumind:ro
+
+  redis:
+    image: redis:7.4-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "64mb", "--maxmemory-policy", "allkeys-lru"]
+    networks: [data]
+    tmpfs: [/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  qdrant:
+    image: qdrant/qdrant:v1.15.5
+    restart: unless-stopped
+    environment:
+      QDRANT__TELEMETRY_DISABLED: "true"
+    volumes:
+      - vector_data:/qdrant/storage
+    networks: [data]
+    healthcheck:
+      test: ["CMD", "bash", "-ec", "exec 3<>/dev/tcp/127.0.0.1/6333; printf 'GET /readyz HTTP/1.0\\r\\n\\r\\n' >&3; grep -q '200 OK' <&3"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  app:
+    extends:
+      file: compose.file.yaml
+      service: app
+    environment:
+      EDUMIND_STACK: "1"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_started
+      qdrant:
+        condition: service_started
+    networks: [default, data]
+    volumes:
+      - db_app:/run/edumind:ro
+
+# 仅 Web 应用可访问外网，数据库不发布到宿主机。
+networks:
+  data:
+    internal: true
+volumes:
+  db_data:
+  db_root:
+  db_app:
+  vector_data:

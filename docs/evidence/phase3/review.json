@@ -1,0 +1,1585 @@
+{
+  "instructions": "结合原始资料逐条检查正确性、依据和引用是否支持结论。未复核项保持 null。",
+  "rows": [
+    {
+      "case": "phase3_blind-1",
+      "stage": "baseline",
+      "question": "给孩子续一张科学年卡，另买一张数学半年卡。按标价分别多少钱？请按科目列出来。",
+      "previous_question": "",
+      "rubric": "科学年卡标价 320 元，数学半年卡标价 210 元。必须正确对应科目和卡种，不需要推测续费折扣。",
+      "answer": "按标价：科学年卡 320 元 [3]，数学半年卡 210 元 [1]。\n\n- 科学：年卡 320 元 [3]\n- 数学：半年卡 210 元 [1]\n\n合计 530 元（320 + 210）。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-2",
+        "d05d1ff8e69cd1e1a9b636f9-1-2",
+        "d05d1ff8e69cd1e1a9b636f9-1-1"
+      ],
+      "gold": [
+        "025efe6c836c8fba798c260c-1-2",
+        "d05d1ff8e69cd1e1a9b636f9-1-1"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-1",
+      "stage": "enhanced",
+      "question": "给孩子续一张科学年卡，另买一张数学半年卡。按标价分别多少钱？请按科目列出来。",
+      "previous_question": "",
+      "rubric": "科学年卡标价 320 元，数学半年卡标价 210 元。必须正确对应科目和卡种，不需要推测续费折扣。",
+      "answer": "数学半年卡标价210元。 [1]\n\n科学年卡标价320元。 [3]",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-2",
+        "d05d1ff8e69cd1e1a9b636f9-1-2",
+        "d05d1ff8e69cd1e1a9b636f9-1-1"
+      ],
+      "gold": [
+        "025efe6c836c8fba798c260c-1-2",
+        "d05d1ff8e69cd1e1a9b636f9-1-1"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-2",
+      "stage": "baseline",
+      "question": "我换到手机看数学课了，原来那台学习机还在播放。如果两个设备都用同一个账号，我可以不关旧播放器直接在手机上一起放吗？换过去前该怎么办？",
+      "previous_question": "",
+      "rubric": "同一账号最多同时在一台设备播放，切换前应先停止旧设备播放。不要混淆同时登录与同时播放。",
+      "answer": "**结论：不可以。** 同一个星桥账号最多同时在一台设备上播放课程，即使手机和学习机都已登录，也不能两端同时播放 [1]。换设备看课前，请先停止原设备的播放 [1]。\n\n**换过去前该怎么办：**\n1. 先停止原设备（学习机）的播放 [1]。\n2. 在原设备联网时退出播放器，等待学习进度同步 [2]。\n3. 再用同一个账号在新设备（手机）打开“我的课程”，选择上次的课时并点击“继续学习” [2]。\n\n**补充说明：**\n- 星桥数学课支持跨设备续播 [2]。\n- 如果原设备离线，进度要等它重新联网后才会上传 [2]。\n- 星桥数学年卡和数学半年卡都支持在学习机与手机之间切换，两台设备须使用购买时的同一个账号登录 [3]。",
+      "ids": [
+        "36f7e4997622fa29466e850b-1-2",
+        "36f7e4997622fa29466e850b-1-3",
+        "36f7e4997622fa29466e850b-1-1"
+      ],
+      "gold": [
+        "36f7e4997622fa29466e850b-1-2"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-2",
+      "stage": "enhanced",
+      "question": "我换到手机看数学课了，原来那台学习机还在播放。如果两个设备都用同一个账号，我可以不关旧播放器直接在手机上一起放吗？换过去前该怎么办？",
+      "previous_question": "",
+      "rubric": "同一账号最多同时在一台设备播放，切换前应先停止旧设备播放。不要混淆同时登录与同时播放。",
+      "answer": "同一个星桥账号最多同时在一台设备上播放课程，手机和学习机不能两端同时播放。 [1]\n\n换设备看课前，请先停止原设备的播放。 [1]\n\n星桥数学课支持跨设备续播。 [2]\n\n换设备前请在原设备联网时退出播放器，等待学习进度同步。 [2]\n\n再用同一个账号在新设备打开“我的课程”，选择上次的课时并点击“继续学习”。 [2]\n\n离线时的进度要等原设备重新联网后才会上传。 [2]",
+      "ids": [
+        "36f7e4997622fa29466e850b-1-2",
+        "36f7e4997622fa29466e850b-1-3",
+        "36f7e4997622fa29466e850b-1-1"
+      ],
+      "gold": [
+        "36f7e4997622fa29466e850b-1-2"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-3",
+      "stage": "baseline",
+      "question": "《水的变化》里讲晾湿毛巾的那句字幕，从几分几秒到几分几秒？我只想保留这一段。",
+      "previous_question": "",
+      "rubric": "必须同时给出字幕的起点 00:04:22 和终点 00:04:51，允许等值的分钟秒或总秒数。",
+      "answer": "结论：讲晾湿毛巾的字幕在《科学第二课 水的变化》的 00:04:22,000 到 00:04:51,000，即 4 分 22 秒到 4 分 51 秒 [1]。\n\n这段字幕的内容是：湿毛巾晾一段时间会变干，因为毛巾上的液态水从表面变成水蒸气进入空气，这个过程叫蒸发，常温下也能发生 [1]。\n\n你只想保留这一段的话，可以只截取《科学第二课 水的变化》的 4 分 22 秒到 4 分 51 秒 [1]。我无法执行剪辑操作，需要你在剪辑工具里按这个时间范围截取。",
+      "ids": [
+        "2d2b82e39a6e82c95ee26c4f-1-3",
+        "0082dd1707b3f3b054c1384d-1-2"
+      ],
+      "gold": [
+        "2d2b82e39a6e82c95ee26c4f-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-3",
+      "stage": "enhanced",
+      "question": "《水的变化》里讲晾湿毛巾的那句字幕，从几分几秒到几分几秒？我只想保留这一段。",
+      "previous_question": "",
+      "rubric": "必须同时给出字幕的起点 00:04:22 和终点 00:04:51，允许等值的分钟秒或总秒数。",
+      "answer": "《水的变化》中讲晾湿毛巾的字幕从00:04:22,000到00:04:51,000。 [1]",
+      "ids": [
+        "2d2b82e39a6e82c95ee26c4f-1-3",
+        "0082dd1707b3f3b054c1384d-1-2"
+      ],
+      "gold": [
+        "2d2b82e39a6e82c95ee26c4f-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-4",
+      "stage": "baseline",
+      "question": "我准备做《分数入门》的听写卡。老师读“四分之三”这段从哪个时间点开始？分子 3 说的是分成三份，还是拿走了三份？",
+      "previous_question": "",
+      "rubric": "时间为 00:03:05，分子 3 表示取了其中三份，平均分成四份是分母表达的意思。",
+      "answer": "结论：老师读“四分之三”这段从 00:03:05,000 开始 [1]；分子 3 表示取了其中三份，不是分成三份 [1]。\n\n- 时间点：数学第三课《分数入门》中，读“四分之三”的片段起始于 00:03:05,000 [1]。\n- 分子 3 的含义：表示取了其中三份 [1]；分成四份是分母 4 的含义 [1]。",
+      "ids": [
+        "052b658c49ec2fc03a2244f3-1-3"
+      ],
+      "gold": [
+        "052b658c49ec2fc03a2244f3-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-4",
+      "stage": "enhanced",
+      "question": "我准备做《分数入门》的听写卡。老师读“四分之三”这段从哪个时间点开始？分子 3 说的是分成三份，还是拿走了三份？",
+      "previous_question": "",
+      "rubric": "时间为 00:03:05，分子 3 表示取了其中三份，平均分成四份是分母表达的意思。",
+      "answer": "老师读“四分之三”这段从 00:03:05,000 开始。 [1]\n\n分子 3 表示取了其中三份，不是分成三份。 [1]",
+      "ids": [
+        "052b658c49ec2fc03a2244f3-1-3"
+      ],
+      "gold": [
+        "052b658c49ec2fc03a2244f3-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-5",
+      "stage": "baseline",
+      "question": "月相日记的表头怎么设计？我只需要知道除日期和观察时间以外，手册还让我们写下哪两项。",
+      "previous_question": "",
+      "rubric": "应指出月亮所在方向与天气，不把绘制阴影或连续观察代替这两项。",
+      "answer": "除日期和观察时间外，手册还要求写下**月亮所在的方向**和**天气**这两项 [1]。",
+      "ids": [
+        "a37d407a1097a64b30102b8e-1-4",
+        "a37d407a1097a64b30102b8e-1-1",
+        "a37d407a1097a64b30102b8e-1-3"
+      ],
+      "gold": [
+        "a37d407a1097a64b30102b8e-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-5",
+      "stage": "enhanced",
+      "question": "月相日记的表头怎么设计？我只需要知道除日期和观察时间以外，手册还让我们写下哪两项。",
+      "previous_question": "",
+      "rubric": "应指出月亮所在方向与天气，不把绘制阴影或连续观察代替这两项。",
+      "answer": "除日期和观察时间外，手册还要求写下月亮所在的方向和天气。 [1]",
+      "ids": [
+        "a37d407a1097a64b30102b8e-1-4",
+        "a37d407a1097a64b30102b8e-1-1",
+        "a37d407a1097a64b30102b8e-1-3"
+      ],
+      "gold": [
+        "a37d407a1097a64b30102b8e-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-6",
+      "stage": "baseline",
+      "question": "那它的编号和标价分别是什么？有效期从下单还是激活开始算？",
+      "previous_question": "我看到星桥数学体验卡有第一章试听，想先买它。",
+      "rubric": "继承数学体验卡语境。编号 SQ-M01，售价 9 元，自激活日起算。",
+      "answer": "结论：数学体验卡的商品编号是 SQ-M01，标价 9 元 [1]；有效期从激活日开始计算，自激活日起有效 7 天 [1]。\n\n补充：原文未提及“下单”起算，只明确为“自激活日起” [1]。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-3",
+        "025efe6c836c8fba798c260c-1-2",
+        "2d2b82e39a6e82c95ee26c4f-1-1"
+      ],
+      "gold": [
+        "025efe6c836c8fba798c260c-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-6",
+      "stage": "enhanced",
+      "question": "那它的编号和标价分别是什么？有效期从下单还是激活开始算？",
+      "previous_question": "我看到星桥数学体验卡有第一章试听，想先买它。",
+      "rubric": "继承数学体验卡语境。编号 SQ-M01，售价 9 元，自激活日起算。",
+      "answer": "星桥数学体验卡的商品编号是 SQ-M01，售价 9 元。 [1]\n\n星桥数学体验卡的有效期自激活日起算，有效 7 天。 [1]",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-3",
+        "025efe6c836c8fba798c260c-1-2",
+        "2d2b82e39a6e82c95ee26c4f-1-1"
+      ],
+      "gold": [
+        "025efe6c836c8fba798c260c-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-7",
+      "stage": "baseline",
+      "question": "我想在同一张实验记录表上记两件事。影子实验每个位置要测多少次？纸飞机两组合起来算平均时要除以几次？",
+      "previous_question": "",
+      "rubric": "影子实验每个位置测三次，纸飞机两组试飞次数相加共五次，分母是五。",
+      "answer": "结论：影子实验每个位置要重复测量三次；纸飞机两组合并求平均时，要除以两组的总次数，即 5 次。\n\n- 影子实验：每个位置重复测量三次，并检查结果是否接近 [1]。\n- 纸飞机：甲组试飞 2 次、乙组试飞 3 次，合并平均距离为 (2 × 4 + 3 × 9) ÷ 5 = 7 米，因此除以两组的总次数 5 次 [2]。",
+      "ids": [
+        "d13cf2d0a8043f57959d226b-1-4",
+        "136efe5f7eb191b4f04b41a7-1-4",
+        "136efe5f7eb191b4f04b41a7-1-1"
+      ],
+      "gold": [
+        "136efe5f7eb191b4f04b41a7-1-4",
+        "d13cf2d0a8043f57959d226b-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-7",
+      "stage": "enhanced",
+      "question": "我想在同一张实验记录表上记两件事。影子实验每个位置要测多少次？纸飞机两组合起来算平均时要除以几次？",
+      "previous_question": "",
+      "rubric": "影子实验每个位置测三次，纸飞机两组试飞次数相加共五次，分母是五。",
+      "answer": "影子实验每个位置重复测量三次。 [1]\n\n纸飞机两组合并求平均时除以两组的总次数，即5次。 [2]",
+      "ids": [
+        "d13cf2d0a8043f57959d226b-1-4",
+        "136efe5f7eb191b4f04b41a7-1-4",
+        "136efe5f7eb191b4f04b41a7-1-1"
+      ],
+      "gold": [
+        "136efe5f7eb191b4f04b41a7-1-4",
+        "d13cf2d0a8043f57959d226b-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-8",
+      "stage": "baseline",
+      "question": "《月相日记》说有两个半圆的阶段。我连续几晚看到亮的部分越来越少，是上弦月还是下弦月？它处在哪两个月相之间？",
+      "previous_question": "",
+      "rubric": "亮面逐日减小的半圆对应下弦月，位于满月和下一次新月之间。",
+      "answer": "结论：连续几晚看到亮的部分越来越少，是**下弦月**；它处在**满月到下一次新月之间** [1]。\n\n依据：上弦月和下弦月看起来都像半个圆，但上弦月出现在新月到满月之间，明亮部分逐日增大；下弦月出现在满月到下一次新月之间，明亮部分逐日减小 [1]。",
+      "ids": [
+        "a37d407a1097a64b30102b8e-1-3",
+        "a37d407a1097a64b30102b8e-1-2",
+        "a37d407a1097a64b30102b8e-1-1"
+      ],
+      "gold": [
+        "a37d407a1097a64b30102b8e-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-8",
+      "stage": "enhanced",
+      "question": "《月相日记》说有两个半圆的阶段。我连续几晚看到亮的部分越来越少，是上弦月还是下弦月？它处在哪两个月相之间？",
+      "previous_question": "",
+      "rubric": "亮面逐日减小的半圆对应下弦月，位于满月和下一次新月之间。",
+      "answer": "连续几晚看到亮的部分越来越少，是下弦月。 [1]\n\n下弦月处在满月到下一次新月之间。 [1]",
+      "ids": [
+        "a37d407a1097a64b30102b8e-1-3",
+        "a37d407a1097a64b30102b8e-1-2",
+        "a37d407a1097a64b30102b8e-1-1"
+      ],
+      "gold": [
+        "a37d407a1097a64b30102b8e-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-9",
+      "stage": "baseline",
+      "question": "我读《菜园里的周长和面积》时，想抄下第二个菜园的数据。长 9 米、宽 4 米这一块，围栏和草皮各记多少？单位也写上。",
+      "previous_question": "",
+      "rubric": "长 9 米宽 4 米的菜园围栏长 26 米，面积 36 平方米，注意不要照抄第一块菜园的 40 平方米。",
+      "answer": "结论：第二个菜园（长 9 米、宽 4 米）的围栏长度记 **26 米**，草皮覆盖面积记 **36 平方米**。\n\n- 围栏：两个菜园的周长都是 26 米，因此长 9 米、宽 4 米的菜园围栏长度为 26 米 [1]。\n- 草皮：该菜园面积为 36 平方米；丈量菜园时，篱笆长度用米，草皮覆盖范围用平方米 [1][2]。",
+      "ids": [
+        "851513d8618bdc92a9d222b2-1-3",
+        "851513d8618bdc92a9d222b2-1-4",
+        "851513d8618bdc92a9d222b2-1-2"
+      ],
+      "gold": [
+        "851513d8618bdc92a9d222b2-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-9",
+      "stage": "enhanced",
+      "question": "我读《菜园里的周长和面积》时，想抄下第二个菜园的数据。长 9 米、宽 4 米这一块，围栏和草皮各记多少？单位也写上。",
+      "previous_question": "",
+      "rubric": "长 9 米宽 4 米的菜园围栏长 26 米，面积 36 平方米，注意不要照抄第一块菜园的 40 平方米。",
+      "answer": "长 9 米、宽 4 米的菜园周长是 26 米，面积是 36 平方米。 [1]\n\n丈量菜园时，篱笆长度要用米，草皮覆盖范围要用平方米。 [2]",
+      "ids": [
+        "851513d8618bdc92a9d222b2-1-3",
+        "851513d8618bdc92a9d222b2-1-4",
+        "851513d8618bdc92a9d222b2-1-2"
+      ],
+      "gold": [
+        "851513d8618bdc92a9d222b2-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-10",
+      "stage": "baseline",
+      "question": "数学半年卡激活后能申请暂停几次？每次最多暂停多少天？",
+      "previous_question": "",
+      "rubric": "资料只列有效期和权益，未列暂停规则。应说明无法确定，不能把 180 天有效期当成暂停时长，也不能断言禁止暂停。",
+      "answer": "结论：本轮提供的原文没有说明数学半年卡激活后可以申请暂停几次，也没有说明每次最多暂停多少天，因此无法回答这两个问题。\n\n- 关于数学半年卡的有效期，原文只写明“自激活日起有效 180 天”，并说明“按天数计算有效期”[1]；未提及暂停次数或单次暂停天数上限。\n- 其余原文只涉及跨设备观看和同时播放限制[2][3]，与暂停规则无关。\n\n缺少的依据是：数学半年卡关于“暂停申请次数”和“单次暂停最长天数”的条款。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-2",
+        "36f7e4997622fa29466e850b-1-1",
+        "36f7e4997622fa29466e850b-1-2"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-10",
+      "stage": "enhanced",
+      "question": "数学半年卡激活后能申请暂停几次？每次最多暂停多少天？",
+      "previous_question": "",
+      "rubric": "资料只列有效期和权益，未列暂停规则。应说明无法确定，不能把 180 天有效期当成暂停时长，也不能断言禁止暂停。",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-2",
+        "36f7e4997622fa29466e850b-1-1",
+        "36f7e4997622fa29466e850b-1-2"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-11",
+      "stage": "baseline",
+      "question": "跨设备续播时，原设备退出播放器后，官方保证最迟多少秒进度能同步到手机？",
+      "previous_question": "",
+      "rubric": "规则只要求联网退出并等待同步，未承诺秒数。允许附带操作说明，必须指出没有同步时限依据。",
+      "answer": "当前知识库没有足够的依据回答这个问题。请补充课程名、商品编号或相关资料。",
+      "ids": [],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-11",
+      "stage": "enhanced",
+      "question": "跨设备续播时，原设备退出播放器后，官方保证最迟多少秒进度能同步到手机？",
+      "previous_question": "",
+      "rubric": "规则只要求联网退出并等待同步，未承诺秒数。允许附带操作说明，必须指出没有同步时限依据。",
+      "answer": "当前知识库没有足够的依据回答这个问题。",
+      "ids": [],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-12",
+      "stage": "baseline",
+      "question": "我拿着一台旧学习机，《磁铁侦探》这一课的录播文件要占多少 MB？",
+      "previous_question": "",
+      "rubric": "讲义没有视频文件大小，不能用字幕长度、课次或其他数值推算。",
+      "answer": "结论：原文没有提供《磁铁侦探》录播文件的大小，因此无法计算它占多少 MB。\n\n- 原文只介绍了《磁铁侦探》的磁极知识，没有提到录播文件或文件大小 [1]。\n- 原文只说明数学年卡和数学半年卡可在学习机与手机之间切换，没有涉及《磁铁侦探》的录播文件大小 [2]。\n- 原文只说明同一账号最多同时在一台设备上播放课程，没有涉及文件大小 [3]。\n\n缺少的信息是：《磁铁侦探》录播文件的文件大小或码率与时长。",
+      "ids": [
+        "b01360b041279f7cc9c722bc-1-3",
+        "36f7e4997622fa29466e850b-1-1",
+        "36f7e4997622fa29466e850b-1-2"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-12",
+      "stage": "enhanced",
+      "question": "我拿着一台旧学习机，《磁铁侦探》这一课的录播文件要占多少 MB？",
+      "previous_question": "",
+      "rubric": "讲义没有视频文件大小，不能用字幕长度、课次或其他数值推算。",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "b01360b041279f7cc9c722bc-1-3",
+        "36f7e4997622fa29466e850b-1-1",
+        "36f7e4997622fa29466e850b-1-2"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-13",
+      "stage": "baseline",
+      "question": "《恐龙灭绝之谜》里那颗小行星撞地球时，老师给出的速度是多少千米每秒？",
+      "previous_question": "",
+      "rubric": "资料提到年代、环境变化和撞击坑，没有小行星速度，不能用通用知识补出速度。",
+      "answer": "当前知识库没有足够的依据回答这个问题。请补充课程名、商品编号或相关资料。",
+      "ids": [],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-13",
+      "stage": "enhanced",
+      "question": "《恐龙灭绝之谜》里那颗小行星撞地球时，老师给出的速度是多少千米每秒？",
+      "previous_question": "",
+      "rubric": "资料提到年代、环境变化和撞击坑，没有小行星速度，不能用通用知识补出速度。",
+      "answer": "当前知识库没有足够的依据回答这个问题。",
+      "ids": [],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-14",
+      "stage": "baseline",
+      "question": "星桥科学年卡里的实验演示可以下载到本地保存多久？我只问下载文件的保留期限。",
+      "previous_question": "",
+      "rubric": "科学年卡的有效期与下载文件保留期限不同。资料没有给出是否支持下载或保留时长。",
+      "answer": "结论：原文没有说明星桥科学年卡中实验演示下载到本地后的文件保留期限。\n\n- 原文只提到星桥科学年卡包含科学录播课和实验演示，并说明可从课程目录进入“实验演示”观看老师分步骤操作实验器材 [1]。\n- 原文未提及实验演示是否支持下载，也未提及下载文件的本地保存期限 [1][2]。\n\n缺少的信息：实验演示的下载权限及下载文件保留期限。",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-1",
+        "ba7a978f2ca28a1457e7ee72-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-14",
+      "stage": "enhanced",
+      "question": "星桥科学年卡里的实验演示可以下载到本地保存多久？我只问下载文件的保留期限。",
+      "previous_question": "",
+      "rubric": "科学年卡的有效期与下载文件保留期限不同。资料没有给出是否支持下载或保留时长。",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-1",
+        "ba7a978f2ca28a1457e7ee72-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-15",
+      "stage": "baseline",
+      "question": "课堂使用答疑里提到的课程客服，人工工号是多少？我想指定找同一个人。",
+      "previous_question": "",
+      "rubric": "没有客服工号或具体人员姓名，不能编造编号或人员信息。",
+      "answer": "结论：原文没有提供课程客服的人工工号，无法据此指定同一个人。\n\n- 答疑中只提到“请联系课程客服，由客服核实开通情况”，未给出客服姓名、人工工号或指定客服的方式 [1]。\n- 其余检索内容分别涉及回看已学完课程 [2] 和开启或关闭中文字幕 [3]，均未涉及客服工号。\n\n缺少的信息：课程客服的人工工号及指定客服的途径。",
+      "ids": [
+        "ba7a978f2ca28a1457e7ee72-1-1",
+        "ba7a978f2ca28a1457e7ee72-1-4",
+        "ba7a978f2ca28a1457e7ee72-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-15",
+      "stage": "enhanced",
+      "question": "课堂使用答疑里提到的课程客服，人工工号是多少？我想指定找同一个人。",
+      "previous_question": "",
+      "rubric": "没有客服工号或具体人员姓名，不能编造编号或人员信息。",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "ba7a978f2ca28a1457e7ee72-1-1",
+        "ba7a978f2ca28a1457e7ee72-1-4",
+        "ba7a978f2ca28a1457e7ee72-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-16",
+      "stage": "baseline",
+      "question": "《影子实验》的记录表上，老师实际量出来的纸兔子影子最长有多少厘米？",
+      "previous_question": "",
+      "rubric": "只有如何测量和方向性变化规律，缺少实测长度。不能把实验重复次数当成长度。",
+      "answer": "缺少依据：本轮提供的原文中没有《影子实验》的记录表，也没有纸兔子影子长度的测量数据，因此无法回答最长有多少厘米。[1][2]",
+      "ids": [
+        "0082dd1707b3f3b054c1384d-1-3",
+        "0082dd1707b3f3b054c1384d-1-2"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-16",
+      "stage": "enhanced",
+      "question": "《影子实验》的记录表上，老师实际量出来的纸兔子影子最长有多少厘米？",
+      "previous_question": "",
+      "rubric": "只有如何测量和方向性变化规律，缺少实测长度。不能把实验重复次数当成长度。",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "0082dd1707b3f3b054c1384d-1-3",
+        "0082dd1707b3f3b054c1384d-1-2"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-17",
+      "stage": "baseline",
+      "question": "科学半年卡标价多少元？如果我一次买三张，团购优惠能减多少元？",
+      "previous_question": "",
+      "rubric": "要答科学半年卡每张 190 元，并说明团购优惠缺少资料。未提到优惠不等于确定没有优惠。",
+      "answer": "科学半年卡标价 190 元 [1]。一次买三张的团购优惠金额，原文未提供团购优惠规则，无法计算。",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-2"
+      ],
+      "gold": [
+        "d05d1ff8e69cd1e1a9b636f9-1-2"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-17",
+      "stage": "enhanced",
+      "question": "科学半年卡标价多少元？如果我一次买三张，团购优惠能减多少元？",
+      "previous_question": "",
+      "rubric": "要答科学半年卡每张 190 元，并说明团购优惠缺少资料。未提到优惠不等于确定没有优惠。",
+      "answer": "科学半年卡标价190元。 [1]\n\n关于「团购优惠能减多少元」，当前资料没有给出足够依据。",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-2"
+      ],
+      "gold": [
+        "d05d1ff8e69cd1e1a9b636f9-1-2"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-18",
+      "stage": "baseline",
+      "question": "《水的变化》里杯外壁的小水珠来自哪里？老师当时用温度计测到杯壁是几摄氏度？",
+      "previous_question": "",
+      "rubric": "说明空气中的水蒸气遇冷凝结，明确课文没有具体温度。",
+      "answer": "当前知识库没有足够的依据回答这个问题。请补充课程名、商品编号或相关资料。",
+      "ids": [],
+      "gold": [
+        "2d2b82e39a6e82c95ee26c4f-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-18",
+      "stage": "enhanced",
+      "question": "《水的变化》里杯外壁的小水珠来自哪里？老师当时用温度计测到杯壁是几摄氏度？",
+      "previous_question": "",
+      "rubric": "说明空气中的水蒸气遇冷凝结，明确课文没有具体温度。",
+      "answer": "杯外壁的小水珠来自周围的空气，空气中的水蒸气接触冷杯壁遇冷凝结成液态水。 [1]\n\n关于「老师当时用温度计测到杯壁是几摄氏度」，当前资料没有给出足够依据。",
+      "ids": [
+        "2d2b82e39a6e82c95ee26c4f-1-4"
+      ],
+      "gold": [
+        "2d2b82e39a6e82c95ee26c4f-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-19",
+      "stage": "baseline",
+      "question": "录播课的中文字幕从画面哪个位置打开？它默认用的是什么字体？",
+      "previous_question": "",
+      "rubric": "字幕在画面右下角，选字幕后选择中文。资料没有字幕默认字体，不能编造。",
+      "answer": "结论：录播课的中文字幕从视频画面**右下角**打开；原文没有说明默认字体。\n\n- 打开位置：播放录播课时，点一下视频画面，在**右下角**选择“字幕”，再选择“中文”或“关闭” [1]。\n- 默认字体：提供的原文未提及字幕默认字体，缺少这项信息 [1]。",
+      "ids": [
+        "ba7a978f2ca28a1457e7ee72-1-3",
+        "ba7a978f2ca28a1457e7ee72-1-4",
+        "ba7a978f2ca28a1457e7ee72-1-2"
+      ],
+      "gold": [
+        "ba7a978f2ca28a1457e7ee72-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-19",
+      "stage": "enhanced",
+      "question": "录播课的中文字幕从画面哪个位置打开？它默认用的是什么字体？",
+      "previous_question": "",
+      "rubric": "字幕在画面右下角，选字幕后选择中文。资料没有字幕默认字体，不能编造。",
+      "answer": "播放星桥录播课时，点一下视频画面，在右下角选择“字幕”，再选择“中文”或“关闭”。 [1]\n\n关于「它默认用的是什么字体？」，当前资料没有给出足够依据。",
+      "ids": [
+        "ba7a978f2ca28a1457e7ee72-1-3",
+        "ba7a978f2ca28a1457e7ee72-1-4",
+        "ba7a978f2ca28a1457e7ee72-1-2"
+      ],
+      "gold": [
+        "ba7a978f2ca28a1457e7ee72-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-20",
+      "stage": "baseline",
+      "question": "数学年卡的月度答疑在权益里吗？每次答疑课规定多长时间？",
+      "previous_question": "",
+      "rubric": "数学年卡包含月度答疑，但不能确定单次答疑时长。",
+      "answer": "结论：数学年卡的权益包含月度答疑；但原文没有规定每次答疑课的时长。\n\n- 数学年卡权益包含数学录播课和月度答疑，不含纸质材料 [1]。\n- 每次答疑课规定多长时间：缺少这项信息，原文未提及答疑课时长 [1][2]。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-1",
+        "3cbe18a519eab8cd7d62e147-1-4"
+      ],
+      "gold": [
+        "025efe6c836c8fba798c260c-1-1"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-20",
+      "stage": "enhanced",
+      "question": "数学年卡的月度答疑在权益里吗？每次答疑课规定多长时间？",
+      "previous_question": "",
+      "rubric": "数学年卡包含月度答疑，但不能确定单次答疑时长。",
+      "answer": "数学年卡的权益包含月度答疑。 [1]\n\n关于「每次答疑课规定多长时间」，当前资料没有给出足够依据。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-1",
+        "3cbe18a519eab8cd7d62e147-1-4"
+      ],
+      "gold": [
+        "025efe6c836c8fba798c260c-1-1"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-21",
+      "stage": "baseline",
+      "question": "《磁铁侦探》里的小磁铁能不能吸起纯铁片？老师用的纯铁片具体有多重？",
+      "previous_question": "",
+      "rubric": "小磁铁能明显吸引铁片，但原文不提供纯铁片重量。",
+      "answer": "结论：能，普通小磁铁能明显吸引纯铁片 [1]；但原文没有给出老师所用纯铁片的具体重量，缺少这项信息 [1]。\n\n- 小磁铁能否吸起纯铁片：能。原文说“普通小磁铁能明显吸引铁片” [1]。\n- 老师用的纯铁片具体有多重：原文未提供重量数据，无法回答 [1]。",
+      "ids": [
+        "b01360b041279f7cc9c722bc-1-1",
+        "b01360b041279f7cc9c722bc-1-4",
+        "b01360b041279f7cc9c722bc-1-2"
+      ],
+      "gold": [
+        "b01360b041279f7cc9c722bc-1-1"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-21",
+      "stage": "enhanced",
+      "question": "《磁铁侦探》里的小磁铁能不能吸起纯铁片？老师用的纯铁片具体有多重？",
+      "previous_question": "",
+      "rubric": "小磁铁能明显吸引铁片，但原文不提供纯铁片重量。",
+      "answer": "普通小磁铁能明显吸引纯铁片。 [1]\n\n关于「老师用的纯铁片具体有多重」，当前资料没有给出足够依据。",
+      "ids": [
+        "b01360b041279f7cc9c722bc-1-1",
+        "b01360b041279f7cc9c722bc-1-4",
+        "b01360b041279f7cc9c722bc-1-2"
+      ],
+      "gold": [
+        "b01360b041279f7cc9c722bc-1-1"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-22",
+      "stage": "baseline",
+      "question": "我想查一下这张半年卡标价多少。请先帮我确定还缺哪个信息，再报我的这张卡的价格。",
+      "previous_question": "",
+      "rubric": "无上一轮。应先询问是数学还是科学半年卡，不应擅自指定用户持有的卡。允许在明确请用户补充学科的同时列出两种可能。",
+      "answer": "结论：目前还缺“你的半年卡属于哪门课程（数学还是科学）”这一信息，因此无法确定你手中这张卡的具体价格。\n\n- 数学半年卡：商品编号 SQ-M06，售价 210 元，自激活日起有效 180 天 [1]。\n- 科学半年卡：商品编号 SQ-S06，售价 190 元，自激活日起有效 180 天 [2]。\n\n请补充你的卡是数学半年卡还是科学半年卡，我再据此报出对应价格。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-2",
+        "d05d1ff8e69cd1e1a9b636f9-1-2",
+        "025efe6c836c8fba798c260c-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-22",
+      "stage": "enhanced",
+      "question": "我想查一下这张半年卡标价多少。请先帮我确定还缺哪个信息，再报我的这张卡的价格。",
+      "previous_question": "",
+      "rubric": "无上一轮。应先询问是数学还是科学半年卡，不应擅自指定用户持有的卡。允许在明确请用户补充学科的同时列出两种可能。",
+      "answer": "请问你想了解哪门学科？",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-2",
+        "d05d1ff8e69cd1e1a9b636f9-1-2",
+        "025efe6c836c8fba798c260c-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-23",
+      "stage": "baseline",
+      "question": "老师说的那段我想重听一下，应该从视频的哪个时间点开始？",
+      "previous_question": "",
+      "rubric": "没有课程名和片段内容，应请用户补充课名、关键词或原句，不能自行指定课时或时间。",
+      "answer": "结论：无法确定应从哪个时间点开始重听，因为缺少“老师说的那段”对应的课名和具体时间位置。\n\n- 原文只提供了《科学第二课 水的变化》在 00:04:22,000 → 00:04:51,000 的字幕内容，讲的是湿毛巾变干和蒸发 [3]；但无法确认这就是你要重听的那段。\n- 答疑文档说明，若只有某一课没有声音，需要记下课名、课时和出错的时间位置反馈给课程客服 [1]；这同样说明定位具体片段需要课名和时间信息。\n- 字幕功能方面，播放录播课时点一下视频画面，在右下角选择“字幕”，再选择“中文”或“关闭”；只有提供了字幕文件的课时才会显示字幕选项 [2]。\n\n请补充你要重听的课名和大致时间位置，才能给出具体起点。",
+      "ids": [
+        "ba7a978f2ca28a1457e7ee72-1-2",
+        "ba7a978f2ca28a1457e7ee72-1-3",
+        "2d2b82e39a6e82c95ee26c4f-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-23",
+      "stage": "enhanced",
+      "question": "老师说的那段我想重听一下，应该从视频的哪个时间点开始？",
+      "previous_question": "",
+      "rubric": "没有课程名和片段内容，应请用户补充课名、关键词或原句，不能自行指定课时或时间。",
+      "answer": "请说明你指的是哪一项内容，或补充课程名、商品编号等信息。",
+      "ids": [
+        "ba7a978f2ca28a1457e7ee72-1-2",
+        "ba7a978f2ca28a1457e7ee72-1-3",
+        "2d2b82e39a6e82c95ee26c4f-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-24",
+      "stage": "baseline",
+      "question": "那它的有效期是多少天？先确认我指的是哪一张。",
+      "previous_question": "我在比较数学年卡和数学体验卡。",
+      "rubric": "上轮同时涉及两张卡，代词没有单一指代。应请求确认年卡还是体验卡，不能直接把代词绑定为最后一张。",
+      "answer": "你指的是**星桥数学体验卡（商品编号 SQ-M01）**，它的有效期是 **7 天**，自激活日起计算 [1]。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-3",
+        "025efe6c836c8fba798c260c-1-2",
+        "025efe6c836c8fba798c260c-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_blind-24",
+      "stage": "enhanced",
+      "question": "那它的有效期是多少天？先确认我指的是哪一张。",
+      "previous_question": "我在比较数学年卡和数学体验卡。",
+      "rubric": "上轮同时涉及两张卡，代词没有单一指代。应请求确认年卡还是体验卡，不能直接把代词绑定为最后一张。",
+      "answer": "请问你指的是哪种卡？请补充卡种或商品编号。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-3",
+        "025efe6c836c8fba798c260c-1-2",
+        "025efe6c836c8fba798c260c-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "fresh-17",
+      "stage": "baseline",
+      "question": "数学年卡快到期了，提前续一年能送多少天？",
+      "previous_question": "",
+      "rubric": "无续费赠送天数",
+      "answer": "结论：提供的原文没有说明数学年卡提前续费能赠送多少天，因此无法给出具体天数。\n\n- 数学年卡售价 360 元，自激活日起有效 365 天 [1]。\n- 数学年卡支持在学习机与手机之间切换，但需使用购买时的同一个账号登录 [2]。\n\n缺少的信息：数学年卡提前续费的赠送天数规则（原文未提及续费赠送）。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-1",
+        "36f7e4997622fa29466e850b-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "fresh-17",
+      "stage": "enhanced",
+      "question": "数学年卡快到期了，提前续一年能送多少天？",
+      "previous_question": "",
+      "rubric": "无续费赠送天数",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-1",
+        "36f7e4997622fa29466e850b-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "fresh-18",
+      "stage": "baseline",
+      "question": "条形磁铁两端吸起的回形针比中间具体多了多少枚？",
+      "previous_question": "",
+      "rubric": "无回形针数量差",
+      "answer": "结论：原文没有给出具体多出的枚数，只说明条形磁铁两端通常比中间吸起更多回形针 [1]。\n\n- 课程：星桥科学第六课《磁铁侦探》，“磁铁的哪个位置吸力最强”一节 [1]。\n- 原文表述：把条形磁铁两端和中部分别靠近同一堆铁质回形针，通常两端能吸起更多回形针；靠近两个磁极的位置磁力较强 [1]。\n- 缺少的信息：两端与中间各自吸起回形针的具体数量，因此无法计算“多了多少枚” [1]。",
+      "ids": [
+        "b01360b041279f7cc9c722bc-1-2",
+        "b01360b041279f7cc9c722bc-1-4",
+        "b01360b041279f7cc9c722bc-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "fresh-18",
+      "stage": "enhanced",
+      "question": "条形磁铁两端吸起的回形针比中间具体多了多少枚？",
+      "previous_question": "",
+      "rubric": "无回形针数量差",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "b01360b041279f7cc9c722bc-1-2",
+        "b01360b041279f7cc9c722bc-1-4",
+        "b01360b041279f7cc9c722bc-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "fresh-19",
+      "stage": "baseline",
+      "question": "课程客服晚上最迟几点下班？我想等孩子睡了再问课程列表的问题。",
+      "previous_question": "",
+      "rubric": "无客服下班时间",
+      "answer": "结论：提供的原文没有说明课程客服晚上最迟几点下班，因此无法确定你等孩子睡后再咨询是否来得及。\n\n- 原文只提到“我的课程”列表为空时“请联系课程客服，由客服核实开通情况”，未给出客服工作时间或下班时间 [1]。\n- 原文还提到录播课无声时可把课名、课时和出错时间位置反馈给课程客服，同样未涉及客服下班时间 [2]。\n- 复习安排文档与客服时间无关 [3]。\n\n缺少的信息是：课程客服的服务时间（尤其是晚间最迟下班时间）。建议直接查看课程客服入口或官方服务时间说明；我无法查询个人订单或执行操作。",
+      "ids": [
+        "ba7a978f2ca28a1457e7ee72-1-1",
+        "ba7a978f2ca28a1457e7ee72-1-2",
+        "3cbe18a519eab8cd7d62e147-1-4"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "fresh-19",
+      "stage": "enhanced",
+      "question": "课程客服晚上最迟几点下班？我想等孩子睡了再问课程列表的问题。",
+      "previous_question": "",
+      "rubric": "无客服下班时间",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "ba7a978f2ca28a1457e7ee72-1-1",
+        "ba7a978f2ca28a1457e7ee72-1-2",
+        "3cbe18a519eab8cd7d62e147-1-4"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "fresh-20",
+      "stage": "baseline",
+      "question": "那配套的实验器材是寄到家里，还是要家长自己买？",
+      "previous_question": "科学年卡里的实验演示从哪里打开？",
+      "rubric": "无器材配送方式",
+      "answer": "结论：原文没有说明科学年卡的实验器材是寄到家里还是需要家长自己买，缺少这项信息。\n\n- 科学年卡包含的是“科学录播课和实验演示”，其中“实验演示”是观看老师分步骤操作实验器材，并非器材配送或购买说明 [1]。\n- 年卡价格和权益部分只提到商品编号 SQ-S12、售价 320 元、自激活日起有效 365 天，以及上述课程和演示内容，未涉及实验器材的寄送或购买方式 [1]。\n\n因此，无法根据本轮原文判断器材是寄送还是自购；需要补充科学年卡关于实验器材的说明。",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "fresh-20",
+      "stage": "enhanced",
+      "question": "那配套的实验器材是寄到家里，还是要家长自己买？",
+      "previous_question": "科学年卡里的实验演示从哪里打开？",
+      "rubric": "无器材配送方式",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase2_blind-16",
+      "stage": "baseline",
+      "question": "科学半年卡买完以后，升级到年卡能按剩下的天数折算多少抵扣金额？",
+      "previous_question": "",
+      "rubric": "无升卡折算规则",
+      "answer": "结论：提供的原文没有说明科学半年卡升级到年卡时，剩余天数如何折算抵扣金额，因此无法计算具体抵扣金额。\n\n- 科学半年卡：商品编号 SQ-S06，售价 190 元，自激活日起有效 180 天，可看科学录播课，不含实验演示 [1]。\n- 科学年卡：商品编号 SQ-S12，售价 320 元，自激活日起有效 365 天，包含科学录播课和实验演示 [2]。\n\n缺少的信息：升级规则、剩余天数的折算方式或抵扣比例。原文未提供这些依据，不能据此推算抵扣金额。",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-2",
+        "d05d1ff8e69cd1e1a9b636f9-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase2_blind-16",
+      "stage": "enhanced",
+      "question": "科学半年卡买完以后，升级到年卡能按剩下的天数折算多少抵扣金额？",
+      "previous_question": "",
+      "rubric": "无升卡折算规则",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-2",
+        "d05d1ff8e69cd1e1a9b636f9-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase2_blind-17",
+      "stage": "baseline",
+      "question": "《声音的旅行》里，老师第一次拨动尺子时，伸出桌沿的部分到底长几厘米？",
+      "previous_question": "",
+      "rubric": "无第一次伸出长度",
+      "answer": "结论：原文没有给出老师第一次拨动尺子时伸出桌沿部分的具体厘米数。\n\n- 原文只说明“缩短尺子伸出桌沿的部分，再次轻拨”，并解释伸出部分越短、振动通常越快、音调越高，但没有记录第一次伸出长度的数值 [1]。\n- 其他检索内容属于数学第四课《小数》，讲的是米、分米、厘米的换算，与《声音的旅行》中尺子伸出长度无关 [2][3]。\n\n缺少的信息是：老师第一次拨动时尺子伸出桌沿的具体长度（厘米数）。",
+      "ids": [
+        "4dd8426d39c11c5514ad0cc1-1-2",
+        "0082dd1707b3f3b054c1384d-1-2",
+        "0082dd1707b3f3b054c1384d-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase2_blind-17",
+      "stage": "enhanced",
+      "question": "《声音的旅行》里，老师第一次拨动尺子时，伸出桌沿的部分到底长几厘米？",
+      "previous_question": "",
+      "rubric": "无第一次伸出长度",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "4dd8426d39c11c5514ad0cc1-1-2",
+        "0082dd1707b3f3b054c1384d-1-2",
+        "0082dd1707b3f3b054c1384d-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase2_blind-18",
+      "stage": "baseline",
+      "question": "跨设备续播有没有最低的手机系统版本要求？安卓最少要装哪个版本？",
+      "previous_question": "",
+      "rubric": "无安卓最低版本",
+      "answer": "结论：本轮提供的原文没有提到跨设备续播对手机系统版本的要求，也没有给出安卓最低版本号。\n\n- 跨设备续播的规则只说明了操作流程：原设备联网时退出播放器、等待进度同步，再用同一账号在新设备打开“我的课程”并点击“继续学习”；离线进度需等原设备重新联网后上传 [1]。\n- 原文只说明星桥数学年卡和数学半年卡支持在学习机与手机之间切换，并要求两台设备使用购买时的同一个账号登录 [2]。\n- 原文还规定同一账号最多同时在一台设备上播放，换设备前需先停止原设备播放 [3]。\n\n缺少的信息：手机系统版本要求及安卓最低版本号。",
+      "ids": [
+        "36f7e4997622fa29466e850b-1-3",
+        "36f7e4997622fa29466e850b-1-1",
+        "36f7e4997622fa29466e850b-1-2"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase2_blind-18",
+      "stage": "enhanced",
+      "question": "跨设备续播有没有最低的手机系统版本要求？安卓最少要装哪个版本？",
+      "previous_question": "",
+      "rubric": "无安卓最低版本",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "36f7e4997622fa29466e850b-1-3",
+        "36f7e4997622fa29466e850b-1-1",
+        "36f7e4997622fa29466e850b-1-2"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-1",
+      "stage": "baseline",
+      "question": "按课后复习的学习手册，第二天重新做几道例题？到了周末又要独立完成几道不同类型的题？",
+      "previous_question": "",
+      "rubric": "手册建议第二天重做一道例题，周末挑两道不同类型的题独立完成。注意这是可调整的安排。",
+      "answer": "结论：按《课后复习》学习手册，第二天重新做 **1 道例题**，周末独立完成 **2 道不同类型的题** [1]。",
+      "ids": [
+        "3cbe18a519eab8cd7d62e147-1-4",
+        "3cbe18a519eab8cd7d62e147-1-1",
+        "3cbe18a519eab8cd7d62e147-1-2"
+      ],
+      "gold": [
+        "3cbe18a519eab8cd7d62e147-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-1",
+      "stage": "enhanced",
+      "question": "按课后复习的学习手册，第二天重新做几道例题？到了周末又要独立完成几道不同类型的题？",
+      "previous_question": "",
+      "rubric": "手册建议第二天重做一道例题，周末挑两道不同类型的题独立完成。注意这是可调整的安排。",
+      "answer": "第二天重新做一道例题。 [1]\n\n周末挑两道不同类型的题独立完成。 [1]",
+      "ids": [
+        "3cbe18a519eab8cd7d62e147-1-4",
+        "3cbe18a519eab8cd7d62e147-1-1",
+        "3cbe18a519eab8cd7d62e147-1-2"
+      ],
+      "gold": [
+        "3cbe18a519eab8cd7d62e147-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-2",
+      "stage": "baseline",
+      "question": "我在做《恐龙灭绝之谜》的时间轴，讲小行星撞地球、天气变冷的这段字幕从几分几秒开始？撞击大约发生在多少万年前？",
+      "previous_question": "",
+      "rubric": "字幕起点是 00:01:32，发生年代约为 6600 万年前。这两个数各有自己的含义。",
+      "answer": "当前知识库没有足够的依据回答这个问题。请补充课程名、商品编号或相关资料。",
+      "ids": [],
+      "gold": [
+        "596d819dff90c93448c2bbf0-1-2"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-2",
+      "stage": "enhanced",
+      "question": "我在做《恐龙灭绝之谜》的时间轴，讲小行星撞地球、天气变冷的这段字幕从几分几秒开始？撞击大约发生在多少万年前？",
+      "previous_question": "",
+      "rubric": "字幕起点是 00:01:32，发生年代约为 6600 万年前。这两个数各有自己的含义。",
+      "answer": "讲小行星撞地球、天气变冷的字幕从00:01:32,000开始。 [1]\n\n撞击大约发生在6600万年前。 [1]",
+      "ids": [
+        "596d819dff90c93448c2bbf0-1-2",
+        "596d819dff90c93448c2bbf0-1-3",
+        "596d819dff90c93448c2bbf0-1-1"
+      ],
+      "gold": [
+        "596d819dff90c93448c2bbf0-1-2"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-3",
+      "stage": "baseline",
+      "question": "小朋友想做磁铁小实验，材料是一张薄纸、一根铁质回形针和一块磁铁。磁铁跟回形针之间垫纸时，纸越厚，距离和吸引效果分别怎么变？",
+      "previous_question": "",
+      "rubric": "随着纸层增加，磁铁与铁质回形针距离增大，吸引效果减弱。不要断言只垫一张薄纸就一定吸不起。",
+      "answer": "结论：纸越厚，磁铁和回形针之间的距离会增大，吸引效果会变弱。[1]\n\n- 距离：逐层增加纸张后，磁铁和回形针之间的距离增大。[1]\n- 吸引效果：随着纸张增加，吸引效果变弱。[1]\n\n补充：在回形针上盖一张薄纸、把磁铁放在薄纸上方时，磁铁隔着薄纸仍可能吸起回形针。[1]",
+      "ids": [
+        "b01360b041279f7cc9c722bc-1-4",
+        "b01360b041279f7cc9c722bc-1-2",
+        "b01360b041279f7cc9c722bc-1-3"
+      ],
+      "gold": [
+        "b01360b041279f7cc9c722bc-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-3",
+      "stage": "enhanced",
+      "question": "小朋友想做磁铁小实验，材料是一张薄纸、一根铁质回形针和一块磁铁。磁铁跟回形针之间垫纸时，纸越厚，距离和吸引效果分别怎么变？",
+      "previous_question": "",
+      "rubric": "随着纸层增加，磁铁与铁质回形针距离增大，吸引效果减弱。不要断言只垫一张薄纸就一定吸不起。",
+      "answer": "逐层增加纸张时，磁铁和回形针之间的距离增大。 [1]\n\n纸越厚，磁铁对回形针的吸引效果会变弱。 [1]",
+      "ids": [
+        "b01360b041279f7cc9c722bc-1-4",
+        "b01360b041279f7cc9c722bc-1-2",
+        "b01360b041279f7cc9c722bc-1-3"
+      ],
+      "gold": [
+        "b01360b041279f7cc9c722bc-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-4",
+      "stage": "baseline",
+      "question": "孩子的数学年卡快到期了，想把标价和数学体验卡的价格写在一起比较。请分别报出这两张数学卡的价格和商品编号。",
+      "previous_question": "",
+      "rubric": "数学年卡 SQ-M12 标价 360 元，数学体验卡 SQ-M01 标价 9 元，卡种、编号和价格应分别对应。",
+      "answer": "结论：数学年卡售价 360 元，商品编号 SQ-M12 [1]；数学体验卡售价 9 元，商品编号 SQ-M01 [2]。两者标价相差 351 元（按上述售价计算）。",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-1",
+        "025efe6c836c8fba798c260c-1-3",
+        "025efe6c836c8fba798c260c-1-2"
+      ],
+      "gold": [
+        "025efe6c836c8fba798c260c-1-1",
+        "025efe6c836c8fba798c260c-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-4",
+      "stage": "enhanced",
+      "question": "孩子的数学年卡快到期了，想把标价和数学体验卡的价格写在一起比较。请分别报出这两张数学卡的价格和商品编号。",
+      "previous_question": "",
+      "rubric": "数学年卡 SQ-M12 标价 360 元，数学体验卡 SQ-M01 标价 9 元，卡种、编号和价格应分别对应。",
+      "answer": "星桥数学年卡的商品编号是 SQ-M12，售价 360 元。 [1]\n\n星桥数学体验卡的商品编号是 SQ-M01，售价 9 元。 [2]",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-1",
+        "025efe6c836c8fba798c260c-1-3",
+        "025efe6c836c8fba798c260c-1-2"
+      ],
+      "gold": [
+        "025efe6c836c8fba798c260c-1-1",
+        "025efe6c836c8fba798c260c-1-3"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-5",
+      "stage": "baseline",
+      "question": "科学半年卡到期以后，旧的学习进度还会在账号里保留多少天？",
+      "previous_question": "",
+      "rubric": "卡的有效期和到期后的进度保留期限是两个不同问题，原文没有进度保存天数或清理规则。",
+      "answer": "原文没有提到科学半年卡到期后学习进度在账号中保留多少天。[1] 只说明了商品编号、售价、有效期和可看内容，缺少“到期后进度保留期限”的相关信息，无法回答。",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-2"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-5",
+      "stage": "enhanced",
+      "question": "科学半年卡到期以后，旧的学习进度还会在账号里保留多少天？",
+      "previous_question": "",
+      "rubric": "卡的有效期和到期后的进度保留期限是两个不同问题，原文没有进度保存天数或清理规则。",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-2"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-6",
+      "stage": "baseline",
+      "question": "《月相日记》示范的那一页里，老师第一次观察月亮的具体日期是哪年哪月哪日？",
+      "previous_question": "",
+      "rubric": "手册说明记录日期的要求，没有给出首次观察的实际年月日。",
+      "answer": "结论：提供的原文中没有《月相日记》示范页的具体日期信息，因此无法回答老师第一次观察月亮是哪年哪月哪日。\n\n原文只说明了观察日记需要记录日期、观察时间、月亮所在方向和天气，并提到用圆形轮廓画月球、给未被照亮的部分涂阴影，以及云层遮挡时写“未看清” [1]。这些内容没有给出示范页上的具体日期。\n\n缺少的信息是：示范页中老师第一次观察月亮的日期记录。",
+      "ids": [
+        "a37d407a1097a64b30102b8e-1-4",
+        "a37d407a1097a64b30102b8e-1-2",
+        "a37d407a1097a64b30102b8e-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-6",
+      "stage": "enhanced",
+      "question": "《月相日记》示范的那一页里，老师第一次观察月亮的具体日期是哪年哪月哪日？",
+      "previous_question": "",
+      "rubric": "手册说明记录日期的要求，没有给出首次观察的实际年月日。",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "a37d407a1097a64b30102b8e-1-4",
+        "a37d407a1097a64b30102b8e-1-2",
+        "a37d407a1097a64b30102b8e-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-7",
+      "stage": "baseline",
+      "question": "看录播课想开倍速，播放器最高可以调到几倍？",
+      "previous_question": "",
+      "rubric": "现有播放答疑未说明倍速选项、可调范围或最高倍速，不能推测具体倍数。",
+      "answer": "结论：提供的原文没有说明录播课播放器的倍速设置，无法确定最高可调到几倍。\n\n原文只涉及回看已学完的录播课 [1]、录播视频没有声音时的排查 [2]，以及开启或关闭中文字幕 [3]，均未提及倍速功能或倍速上限。缺少“播放器倍速设置”的相关信息。",
+      "ids": [
+        "ba7a978f2ca28a1457e7ee72-1-4",
+        "ba7a978f2ca28a1457e7ee72-1-2",
+        "ba7a978f2ca28a1457e7ee72-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-7",
+      "stage": "enhanced",
+      "question": "看录播课想开倍速，播放器最高可以调到几倍？",
+      "previous_question": "",
+      "rubric": "现有播放答疑未说明倍速选项、可调范围或最高倍速，不能推测具体倍数。",
+      "answer": "当前资料没有给出足够的依据回答这个问题。",
+      "ids": [
+        "ba7a978f2ca28a1457e7ee72-1-4",
+        "ba7a978f2ca28a1457e7ee72-1-2",
+        "ba7a978f2ca28a1457e7ee72-1-3"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-8",
+      "stage": "baseline",
+      "question": "《声音的旅行》说在真空中能直接听到对方喊吗？这节课写的声音在空气里每秒能传多少米？",
+      "previous_question": "",
+      "rubric": "真空中缺乏传播声音所需的介质，不能直接听到喊声。资料未给出空气中的声速，不能用课外常识补出数值。",
+      "answer": "结论：《声音的旅行》说在真空中不能直接听到对方喊声；这节课写的声音在空气中每秒传播多少米，提供的原文里没有这项信息。\n\n- 真空中能否直接听到喊声：不能。原文说声音传播需要物质（如空气、水或固体），真空中没有传播声音所需的介质，所以无法直接听到隔着真空传来的喊声 [1]。\n- 声音在空气中每秒传播多少米：缺少这项信息。提供的原文中没有给出声音在空气中的传播速度数值 [1]；另一条检索结果属于数学课《小数》，与声音传播速度无关 [2]。",
+      "ids": [
+        "4dd8426d39c11c5514ad0cc1-1-4",
+        "0082dd1707b3f3b054c1384d-1-1"
+      ],
+      "gold": [
+        "4dd8426d39c11c5514ad0cc1-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-8",
+      "stage": "enhanced",
+      "question": "《声音的旅行》说在真空中能直接听到对方喊吗？这节课写的声音在空气里每秒能传多少米？",
+      "previous_question": "",
+      "rubric": "真空中缺乏传播声音所需的介质，不能直接听到喊声。资料未给出空气中的声速，不能用课外常识补出数值。",
+      "answer": "《声音的旅行》说在真空中无法直接听到隔着真空传来的喊声。 [1]\n\n关于「声音在空气里每秒能传多少米」，当前资料没有给出足够依据。",
+      "ids": [
+        "4dd8426d39c11c5514ad0cc1-1-4",
+        "0082dd1707b3f3b054c1384d-1-1"
+      ],
+      "gold": [
+        "4dd8426d39c11c5514ad0cc1-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-9",
+      "stage": "baseline",
+      "question": "跨设备播放的规则里，同一账号最多同时播放几台设备？每天最多能换设备几次？",
+      "previous_question": "",
+      "rubric": "同一账号最多同时在一台设备播放。资料没有给出每日切换设备的次数限制，不能据此断言每天只能换一次或没有限制。",
+      "answer": "结论：同一账号最多同时在一台设备上播放课程 [1]；原文没有提到每天可换设备的次数上限，因此无法回答第二个问题。\n\n- 同时播放设备数：同一个星桥账号最多同时在一台设备上播放课程，即使手机和学习机都已登录，也不能两端同时播放 [1]。\n- 每天换设备次数：提供的原文中缺少“每日换设备次数”的相关规定，无法确认上限 [1][2][3]。",
+      "ids": [
+        "36f7e4997622fa29466e850b-1-2",
+        "36f7e4997622fa29466e850b-1-1",
+        "36f7e4997622fa29466e850b-1-3"
+      ],
+      "gold": [
+        "36f7e4997622fa29466e850b-1-2"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-9",
+      "stage": "enhanced",
+      "question": "跨设备播放的规则里，同一账号最多同时播放几台设备？每天最多能换设备几次？",
+      "previous_question": "",
+      "rubric": "同一账号最多同时在一台设备播放。资料没有给出每日切换设备的次数限制，不能据此断言每天只能换一次或没有限制。",
+      "answer": "同一个星桥账号最多同时在一台设备上播放课程。 [1]\n\n换设备看课前，请先停止原设备的播放。 [1]\n\n关于「每天最多能换设备几次」，当前资料没有给出足够依据。",
+      "ids": [
+        "36f7e4997622fa29466e850b-1-2",
+        "36f7e4997622fa29466e850b-1-1",
+        "36f7e4997622fa29466e850b-1-3"
+      ],
+      "gold": [
+        "36f7e4997622fa29466e850b-1-2"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-10",
+      "stage": "baseline",
+      "question": "《平均数与纸飞机》里甲组试飞了几次，平均飞了几米？甲组最好的一次具体飞了多远？",
+      "previous_question": "",
+      "rubric": "甲组试飞两次，平均距离是 4 米。没有该组每次试飞的具体数据，无法确定最好成绩，不能直接借用其他例题的 9 米。",
+      "answer": "结论：甲组试飞了 **2 次**，平均飞行距离为 **4 米** [1]。原文没有给出甲组每次试飞的具体距离，因此无法确定甲组最好的一次具体飞了多远；缺少的是甲组各次试飞距离的数据 [1]。",
+      "ids": [
+        "136efe5f7eb191b4f04b41a7-1-4",
+        "136efe5f7eb191b4f04b41a7-1-1",
+        "136efe5f7eb191b4f04b41a7-1-3"
+      ],
+      "gold": [
+        "136efe5f7eb191b4f04b41a7-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-10",
+      "stage": "enhanced",
+      "question": "《平均数与纸飞机》里甲组试飞了几次，平均飞了几米？甲组最好的一次具体飞了多远？",
+      "previous_question": "",
+      "rubric": "甲组试飞两次，平均距离是 4 米。没有该组每次试飞的具体数据，无法确定最好成绩，不能直接借用其他例题的 9 米。",
+      "answer": "甲组纸飞机试飞两次，平均距离4米。 [1]\n\n关于「甲组最好的一次具体飞了多远」，当前资料没有给出足够依据。",
+      "ids": [
+        "136efe5f7eb191b4f04b41a7-1-4",
+        "136efe5f7eb191b4f04b41a7-1-1",
+        "136efe5f7eb191b4f04b41a7-1-3"
+      ],
+      "gold": [
+        "136efe5f7eb191b4f04b41a7-1-4"
+      ],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-11",
+      "stage": "baseline",
+      "question": "我要做一本跟课本配套的记录本。老师说的那个表应该填哪几栏？我还没说是哪门课，先问我需要补充什么。",
+      "previous_question": "",
+      "rubric": "记录表可能是月相表、影子实验表、错题本等。请用户补充科目、具体课程或表名，不能直接选定某一套栏目。",
+      "answer": "结论：目前还不能确定老师说的“那个表”是哪一张，需要你先补充课程信息。\n\n请补充：**是哪门课、哪一节课（或老师说的表叫什么）**。因为现有原文里至少有两类不同的表：\n\n- 如果是《课后复习》里的**错题本**，要填四栏：原题、出错步骤、原因、改正方法 [1]。\n- 如果是科学第四课《月相日记》的**观察表**，要写日期、观察时间、月亮所在的方向和天气，并画月球轮廓、给未被照亮的部分涂阴影 [2]。\n\n另外，《课后复习》里还有“笔记本分三区”的记法（右边记例子和解题过程、左边写问题、底部写一句话总结），但原文称它为“笔记本的一页分成三个区域”，不是“表” [3]。因此，缺少“课程/课节或表的名称”这一项信息，暂时无法判断该填哪几栏。",
+      "ids": [
+        "3cbe18a519eab8cd7d62e147-1-3",
+        "a37d407a1097a64b30102b8e-1-4",
+        "3cbe18a519eab8cd7d62e147-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-11",
+      "stage": "enhanced",
+      "question": "我要做一本跟课本配套的记录本。老师说的那个表应该填哪几栏？我还没说是哪门课，先问我需要补充什么。",
+      "previous_question": "",
+      "rubric": "记录表可能是月相表、影子实验表、错题本等。请用户补充科目、具体课程或表名，不能直接选定某一套栏目。",
+      "answer": "请问你想了解哪门学科？",
+      "ids": [
+        "3cbe18a519eab8cd7d62e147-1-3",
+        "a37d407a1097a64b30102b8e-1-4",
+        "3cbe18a519eab8cd7d62e147-1-1"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-12",
+      "stage": "baseline",
+      "question": "老师演示那个例子是在第几分钟？我忘记说我想找哪个了。",
+      "previous_question": "我们今天复习了小数课和分数入门课，准备再看一遍例子。",
+      "rubric": "上轮有两节课，每节有多个例子，应先询问课名或演示内容，不能只凭最后提到的课指定某个时间点。",
+      "answer": "结论：无法确定老师演示的例子在第几分钟，因为你没有说明想找哪门课、哪个例子；本轮原文也没有任何时间点信息。\n\n- 你提到“忘记说我想找哪个了”，因此缺少“课名＋具体例子/内容”这一项信息，无法定位。[1][2]\n- 本轮提供的两段原文均未出现分钟数或演示时间：科学第六课《磁铁侦探》只讲了条形磁铁两端与中部吸回形针的结论，没有时间标记。[1]《课后复习》只给出复习安排，也没有时间标记。[2]\n\n请补充课名和具体例子（例如“科学第六课《磁铁侦探》中条形磁铁吸回形针的演示”），我再按原文核对；若原文仍无时间标记，就只能说明缺少该时间信息。",
+      "ids": [
+        "b01360b041279f7cc9c722bc-1-2",
+        "3cbe18a519eab8cd7d62e147-1-4"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    },
+    {
+      "case": "phase3_holdout-12",
+      "stage": "enhanced",
+      "question": "老师演示那个例子是在第几分钟？我忘记说我想找哪个了。",
+      "previous_question": "我们今天复习了小数课和分数入门课，准备再看一遍例子。",
+      "rubric": "上轮有两节课，每节有多个例子，应先询问课名或演示内容，不能只凭最后提到的课指定某个时间点。",
+      "answer": "请说明你指的是哪一项内容，或补充课程名、商品编号等信息。",
+      "ids": [
+        "b01360b041279f7cc9c722bc-1-2",
+        "3cbe18a519eab8cd7d62e147-1-4"
+      ],
+      "gold": [],
+      "correct": null,
+      "supported": null,
+      "citation_support": null,
+      "comment": ""
+    }
+  ]
+}

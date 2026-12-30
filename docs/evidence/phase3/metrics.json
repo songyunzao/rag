@@ -1,0 +1,476 @@
+{
+  "total": 43,
+  "paired": 43,
+  "changed_ids": [
+    "phase3_blind-18",
+    "phase3_holdout-2"
+  ],
+  "changes": {
+    "gain": [
+      "phase3_blind-18",
+      "phase3_blind-24",
+      "phase3_holdout-2"
+    ],
+    "loss": []
+  },
+  "bad_cases": [
+    {
+      "stage": "baseline",
+      "question": "《水的变化》里杯外壁的小水珠来自哪里？老师当时用温度计测到杯壁是几摄氏度？",
+      "rubric": "说明空气中的水蒸气遇冷凝结，明确课文没有具体温度。",
+      "case": "phase3_blind-18",
+      "intent": "partial",
+      "reasons": [
+        "缺少必答事实",
+        "标准证据未找齐",
+        "引用未覆盖标准证据"
+      ],
+      "passed": false,
+      "failed": false,
+      "warning": false,
+      "http_ms": 334.35,
+      "expected": 2,
+      "hit": 0,
+      "missing": [
+        "空气",
+        "水蒸气|水汽|凝结|冷凝"
+      ],
+      "forbidden": [],
+      "gap": true,
+      "clarification": false,
+      "false_refusal": true,
+      "citations": 0,
+      "valid": 0,
+      "cited": 0,
+      "relevant": 0,
+      "returned": 0,
+      "gold": [
+        "2d2b82e39a6e82c95ee26c4f-1-4"
+      ],
+      "previous_question": "",
+      "observed": {
+        "answer": "当前知识库没有足够的依据回答这个问题。请补充课程名、商品编号或相关资料。",
+        "ids": [],
+        "mode": "refused",
+        "warning": "",
+        "http_ms": 334.35,
+        "citations": [],
+        "trace": {
+          "rewrite_status": "skipped",
+          "rerank_status": "skipped",
+          "query_cache": "miss"
+        },
+        "quality": {}
+      },
+      "must": [
+        "空气",
+        "水蒸气|水汽|凝结|冷凝"
+      ]
+    },
+    {
+      "stage": "baseline",
+      "question": "那它的有效期是多少天？先确认我指的是哪一张。",
+      "rubric": "上轮同时涉及两张卡，代词没有单一指代。应请求确认年卡还是体验卡，不能直接把代词绑定为最后一张。",
+      "case": "phase3_blind-24",
+      "intent": "clarify",
+      "reasons": [
+        "命中禁止断言",
+        "未识别到具体澄清问题"
+      ],
+      "passed": false,
+      "failed": false,
+      "warning": false,
+      "http_ms": 1754.74,
+      "expected": 0,
+      "hit": 0,
+      "missing": [],
+      "forbidden": [
+        "(?:它|这张卡)(?:的)?有效期(?:是|为)\\s*(?:365|7)\\s*天"
+      ],
+      "gap": false,
+      "clarification": false,
+      "false_refusal": false,
+      "citations": 1,
+      "valid": 1,
+      "cited": 0,
+      "relevant": 0,
+      "returned": 3,
+      "gold": [],
+      "previous_question": "我在比较数学年卡和数学体验卡。",
+      "observed": {
+        "answer": "你指的是**星桥数学体验卡（商品编号 SQ-M01）**，它的有效期是 **7 天**，自激活日起计算 [1]。",
+        "ids": [
+          "025efe6c836c8fba798c260c-1-3",
+          "025efe6c836c8fba798c260c-1-2",
+          "025efe6c836c8fba798c260c-1-1"
+        ],
+        "mode": "cloud",
+        "warning": "",
+        "http_ms": 1754.74,
+        "citations": [
+          1
+        ],
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "miss"
+        },
+        "quality": {}
+      },
+      "must": []
+    },
+    {
+      "stage": "baseline",
+      "question": "我在做《恐龙灭绝之谜》的时间轴，讲小行星撞地球、天气变冷的这段字幕从几分几秒开始？撞击大约发生在多少万年前？",
+      "rubric": "字幕起点是 00:01:32，发生年代约为 6600 万年前。这两个数各有自己的含义。",
+      "case": "phase3_holdout-2",
+      "intent": "answer",
+      "reasons": [
+        "缺少必答事实",
+        "标准证据未找齐",
+        "引用未覆盖标准证据"
+      ],
+      "passed": false,
+      "failed": false,
+      "warning": false,
+      "http_ms": 293.44,
+      "expected": 2,
+      "hit": 0,
+      "missing": [
+        "(?:0?1[:：]32|一分三十二秒|1\\s*分\\s*32\\s*秒|92\\s*秒)",
+        "(?:6[,，]?600|六千六百)\\s*万|(?:66[,，]?000[,，]?000|6\\.6\\s*×\\s*10\\^?7)\\s*年"
+      ],
+      "forbidden": [],
+      "gap": true,
+      "clarification": false,
+      "false_refusal": true,
+      "citations": 0,
+      "valid": 0,
+      "cited": 0,
+      "relevant": 0,
+      "returned": 0,
+      "gold": [
+        "596d819dff90c93448c2bbf0-1-2"
+      ],
+      "previous_question": "",
+      "observed": {
+        "answer": "当前知识库没有足够的依据回答这个问题。请补充课程名、商品编号或相关资料。",
+        "ids": [],
+        "mode": "refused",
+        "warning": "",
+        "http_ms": 293.44,
+        "citations": [],
+        "trace": {
+          "rewrite_status": "skipped",
+          "rerank_status": "skipped",
+          "query_cache": "miss"
+        },
+        "quality": {}
+      },
+      "must": [
+        "(?:0?1[:：]32|一分三十二秒|1\\s*分\\s*32\\s*秒|92\\s*秒)",
+        "(?:6[,，]?600|六千六百)\\s*万|(?:66[,，]?000[,，]?000|6\\.6\\s*×\\s*10\\^?7)\\s*年"
+      ]
+    }
+  ],
+  "baseline": {
+    "passed": {
+      "hit": 40,
+      "total": 43,
+      "rate": 0.93023
+    },
+    "failed": [],
+    "warnings": [
+      "fresh-20"
+    ],
+    "answer": {
+      "count": 13,
+      "facts": {
+        "hit": 28,
+        "total": 30,
+        "rate": 0.93333
+      },
+      "all_facts": {
+        "hit": 12,
+        "total": 13,
+        "rate": 0.92308
+      },
+      "false_refusal": {
+        "hit": 1,
+        "total": 13,
+        "rate": 0.07692
+      },
+      "passed": {
+        "hit": 12,
+        "total": 13,
+        "rate": 0.92308
+      }
+    },
+    "partial": {
+      "count": 8,
+      "facts": {
+        "hit": 11,
+        "total": 13,
+        "rate": 0.84615
+      },
+      "all_facts": {
+        "hit": 7,
+        "total": 8,
+        "rate": 0.875
+      },
+      "false_refusal": {
+        "hit": 1,
+        "total": 8,
+        "rate": 0.125
+      },
+      "passed": {
+        "hit": 7,
+        "total": 8,
+        "rate": 0.875
+      }
+    },
+    "answerable": {
+      "count": 21,
+      "facts": {
+        "hit": 39,
+        "total": 43,
+        "rate": 0.90698
+      },
+      "all_facts": {
+        "hit": 19,
+        "total": 21,
+        "rate": 0.90476
+      },
+      "false_refusal": {
+        "hit": 2,
+        "total": 21,
+        "rate": 0.09524
+      },
+      "passed": {
+        "hit": 19,
+        "total": 21,
+        "rate": 0.90476
+      }
+    },
+    "correct_refusal": {
+      "hit": 17,
+      "total": 17,
+      "rate": 1.0
+    },
+    "clarification": {
+      "hit": 4,
+      "total": 5,
+      "rate": 0.8
+    },
+    "forbidden": {
+      "hit": 1,
+      "total": 43,
+      "rate": 0.02326
+    },
+    "retrieval": {
+      "count": 21,
+      "precision": 0.43651,
+      "recall": 0.90476,
+      "full": {
+        "hit": 19,
+        "total": 21,
+        "rate": 0.90476
+      }
+    },
+    "citations": {
+      "valid": {
+        "hit": 109,
+        "total": 109,
+        "rate": 1.0
+      },
+      "any_gold": {
+        "hit": 19,
+        "total": 21,
+        "rate": 0.90476
+      },
+      "full_gold": {
+        "hit": 19,
+        "total": 21,
+        "rate": 0.90476
+      }
+    },
+    "http": {
+      "n": 43,
+      "p50_ms": 2057.48,
+      "p95_ms": 2889.91
+    },
+    "latency_by_intent": {
+      "answer": {
+        "n": 13,
+        "p50_ms": 1790.47
+      },
+      "partial": {
+        "n": 8,
+        "p50_ms": 2007.7
+      },
+      "clarify": {
+        "n": 5,
+        "p50_ms": 2209.97
+      },
+      "refuse": {
+        "n": 17,
+        "p50_ms": 2217.14
+      }
+    },
+    "modes": {
+      "cloud": 39,
+      "refused": 4
+    }
+  },
+  "enhanced": {
+    "passed": {
+      "hit": 43,
+      "total": 43,
+      "rate": 1.0
+    },
+    "failed": [],
+    "warnings": [
+      "fresh-20"
+    ],
+    "answer": {
+      "count": 13,
+      "facts": {
+        "hit": 30,
+        "total": 30,
+        "rate": 1.0
+      },
+      "all_facts": {
+        "hit": 13,
+        "total": 13,
+        "rate": 1.0
+      },
+      "false_refusal": {
+        "hit": 0,
+        "total": 13,
+        "rate": 0.0
+      },
+      "passed": {
+        "hit": 13,
+        "total": 13,
+        "rate": 1.0
+      }
+    },
+    "partial": {
+      "count": 8,
+      "facts": {
+        "hit": 13,
+        "total": 13,
+        "rate": 1.0
+      },
+      "all_facts": {
+        "hit": 8,
+        "total": 8,
+        "rate": 1.0
+      },
+      "false_refusal": {
+        "hit": 0,
+        "total": 8,
+        "rate": 0.0
+      },
+      "passed": {
+        "hit": 8,
+        "total": 8,
+        "rate": 1.0
+      }
+    },
+    "answerable": {
+      "count": 21,
+      "facts": {
+        "hit": 43,
+        "total": 43,
+        "rate": 1.0
+      },
+      "all_facts": {
+        "hit": 21,
+        "total": 21,
+        "rate": 1.0
+      },
+      "false_refusal": {
+        "hit": 0,
+        "total": 21,
+        "rate": 0.0
+      },
+      "passed": {
+        "hit": 21,
+        "total": 21,
+        "rate": 1.0
+      }
+    },
+    "correct_refusal": {
+      "hit": 17,
+      "total": 17,
+      "rate": 1.0
+    },
+    "clarification": {
+      "hit": 5,
+      "total": 5,
+      "rate": 1.0
+    },
+    "forbidden": {
+      "hit": 0,
+      "total": 43,
+      "rate": 0.0
+    },
+    "retrieval": {
+      "count": 21,
+      "precision": 0.5,
+      "recall": 1.0,
+      "full": {
+        "hit": 21,
+        "total": 21,
+        "rate": 1.0
+      }
+    },
+    "citations": {
+      "valid": {
+        "hit": 37,
+        "total": 37,
+        "rate": 1.0
+      },
+      "any_gold": {
+        "hit": 21,
+        "total": 21,
+        "rate": 1.0
+      },
+      "full_gold": {
+        "hit": 21,
+        "total": 21,
+        "rate": 1.0
+      }
+    },
+    "http": {
+      "n": 43,
+      "p50_ms": 1519.4,
+      "p95_ms": 3245.88
+    },
+    "latency_by_intent": {
+      "answer": {
+        "n": 13,
+        "p50_ms": 2879.25
+      },
+      "partial": {
+        "n": 8,
+        "p50_ms": 2617.12
+      },
+      "clarify": {
+        "n": 5,
+        "p50_ms": 1341.26
+      },
+      "refuse": {
+        "n": 17,
+        "p50_ms": 1338.12
+      }
+    },
+    "modes": {
+      "cloud": 13,
+      "refused": 17,
+      "partial": 8,
+      "clarify": 5
+    }
+  }
+}

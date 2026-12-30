@@ -1,0 +1,261 @@
+{
+  "utc": "2026-12-24T08:50:00.711382+00:00",
+  "warm_without_warning": true,
+  "median_ms": {
+    "answerable": {
+      "baseline": 1754.8400000000001,
+      "enhanced": 2288.37
+    },
+    "other": {
+      "baseline": 1776.025,
+      "enhanced": 1316.62
+    }
+  },
+  "rows": [
+    {
+      "case": "phase3_blind-1",
+      "intent": "answer",
+      "order": [
+        "baseline",
+        "enhanced"
+      ],
+      "baseline": {
+        "mode": "cloud",
+        "warning": "",
+        "http_ms": 1902.22,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 1
+      },
+      "enhanced": {
+        "mode": "cloud",
+        "warning": "",
+        "http_ms": 2230.83,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 3
+      }
+    },
+    {
+      "case": "phase3_blind-2",
+      "intent": "answer",
+      "order": [
+        "enhanced",
+        "baseline"
+      ],
+      "enhanced": {
+        "mode": "cloud",
+        "warning": "",
+        "http_ms": 3537.0,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 3
+      },
+      "baseline": {
+        "mode": "cloud",
+        "warning": "",
+        "http_ms": 2913.77,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 1
+      }
+    },
+    {
+      "case": "phase3_blind-17",
+      "intent": "partial",
+      "order": [
+        "baseline",
+        "enhanced"
+      ],
+      "baseline": {
+        "mode": "cloud",
+        "warning": "",
+        "http_ms": 1607.46,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "skipped",
+          "query_cache": "hit"
+        },
+        "answer_calls": 1
+      },
+      "enhanced": {
+        "mode": "partial",
+        "warning": "",
+        "http_ms": 2082.31,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "skipped",
+          "query_cache": "hit"
+        },
+        "answer_calls": 3
+      }
+    },
+    {
+      "case": "phase3_blind-18",
+      "intent": "partial",
+      "order": [
+        "enhanced",
+        "baseline"
+      ],
+      "enhanced": {
+        "mode": "partial",
+        "warning": "",
+        "http_ms": 2345.91,
+        "trace": {
+          "rewrite_status": "skipped",
+          "rerank_status": "skipped",
+          "query_cache": "hit",
+          "recovery_probes": [
+            "《水的变化》里杯外壁的小水珠来自哪里",
+            "老师当时用温度计测到杯壁是几摄氏度？"
+          ],
+          "recovery_hits": 1
+        },
+        "answer_calls": 3
+      },
+      "baseline": {
+        "mode": "refused",
+        "warning": "",
+        "http_ms": 26.15,
+        "trace": {
+          "rewrite_status": "skipped",
+          "rerank_status": "skipped",
+          "query_cache": "hit"
+        },
+        "answer_calls": 0
+      }
+    },
+    {
+      "case": "phase3_blind-10",
+      "intent": "refuse",
+      "order": [
+        "baseline",
+        "enhanced"
+      ],
+      "baseline": {
+        "mode": "cloud",
+        "warning": "",
+        "http_ms": 1830.24,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 1
+      },
+      "enhanced": {
+        "mode": "refused",
+        "warning": "",
+        "http_ms": 1308.38,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 1
+      }
+    },
+    {
+      "case": "phase3_blind-12",
+      "intent": "refuse",
+      "order": [
+        "enhanced",
+        "baseline"
+      ],
+      "enhanced": {
+        "mode": "refused",
+        "warning": "",
+        "http_ms": 1325.89,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 1
+      },
+      "baseline": {
+        "mode": "cloud",
+        "warning": "",
+        "http_ms": 1956.2,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 1
+      }
+    },
+    {
+      "case": "phase3_blind-22",
+      "intent": "clarify",
+      "order": [
+        "baseline",
+        "enhanced"
+      ],
+      "baseline": {
+        "mode": "cloud",
+        "warning": "",
+        "http_ms": 1721.81,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 1
+      },
+      "enhanced": {
+        "mode": "clarify",
+        "warning": "",
+        "http_ms": 1324.86,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 1
+      }
+    },
+    {
+      "case": "phase3_blind-24",
+      "intent": "clarify",
+      "order": [
+        "enhanced",
+        "baseline"
+      ],
+      "enhanced": {
+        "mode": "clarify",
+        "warning": "",
+        "http_ms": 679.96,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 0
+      },
+      "baseline": {
+        "mode": "cloud",
+        "warning": "",
+        "http_ms": 1317.48,
+        "trace": {
+          "rewrite_status": "deepseek",
+          "rerank_status": "qwen3-rerank",
+          "query_cache": "hit"
+        },
+        "answer_calls": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+......................................F................................. [ 43%]
+........................................................................ [ 86%]
+.......................                                                  [100%]
+=================================== FAILURES ===================================
+______________________ test_no_online_import_and_restart _______________________
+  + Exception Group Traceback (most recent call last):
+  |   File "/app/tests/test_ingestion.py", line 64, in test_no_online_import_and_restart
+  |     result = ask(c)
+  |   File "/app/tests/test_ingestion.py", line 23, in ask
+  |     r = client.post("/api/ask", json=dict(question=QUESTION, generate=False, hierarchy=True, top_k=1))
+  |   File "/usr/local/lib/python3.13/site-packages/httpx2/_client.py", line 1204, in post
+  |     return self.request(
+  |            ~~~~~~~~~~~~^
+  |         "POST",
+  |         ^^^^^^^
+  |     ...<11 lines>...
+  |         extensions=extensions,
+  |         ^^^^^^^^^^^^^^^^^^^^^^
+  |     )
+  |     ^
+  |   File "/usr/local/lib/python3.13/site-packages/starlette/testclient.py", line 518, in request
+  |     return super().request(
+  |            ~~~~~~~~~~~~~~~^
+  |         method,
+  |         ^^^^^^^
+  |     ...<11 lines>...
+  |         extensions=extensions,
+  |         ^^^^^^^^^^^^^^^^^^^^^^
+  |     )
+  |     ^
+  |   File "/usr/local/lib/python3.13/site-packages/httpx2/_client.py", line 794, in request
+  |     return self.send(request, auth=auth, follow_redirects=follow_redirects)
+  |            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/usr/local/lib/python3.13/site-packages/httpx2/_client.py", line 977, in send
+  |     response = self._send_handling_auth(
+  |         request,
+  |     ...<2 lines>...
+  |         history=[],
+  |     )
+  |   File "/usr/local/lib/python3.13/site-packages/httpx2/_client.py", line 1005, in _send_handling_auth
+  |     response = self._send_handling_redirects(
+  |         request,
+  |         follow_redirects=follow_redirects,
+  |         history=history,
+  |     )
+  |   File "/usr/local/lib/python3.13/site-packages/httpx2/_client.py", line 1040, in _send_handling_redirects
+  |     response = self._send_single_request(request)
+  |   File "/usr/local/lib/python3.13/site-packages/httpx2/_client.py", line 1073, in _send_single_request
+  |     response = transport.handle_request(request)
+  |   File "/usr/local/lib/python3.13/site-packages/starlette/testclient.py", line 419, in handle_request
+  |     stack.close()
+  |     ~~~~~~~~~~~^^
+  |   File "/usr/local/lib/python3.13/contextlib.py", line 627, in close
+  |     self.__exit__(None, None, None)
+  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  |   File "/usr/local/lib/python3.13/contextlib.py", line 619, in __exit__
+  |     raise exc
+  |   File "/usr/local/lib/python3.13/contextlib.py", line 604, in __exit__
+  |     if cb(*exc_details):
+  |        ~~^^^^^^^^^^^^^^
+  |   File "/usr/local/lib/python3.13/site-packages/starlette/testclient.py", line 399, in close_app
+  |     raise exception
+  |   File "/usr/local/lib/python3.13/site-packages/anyio/from_thread.py", line 272, in _call_func
+  |     retval = await retval_or_awaitable
+  |              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/usr/local/lib/python3.13/site-packages/starlette/testclient.py", line 366, in run_app
+  |     await self.app(scope, receive, send)
+  |   File "/usr/local/lib/python3.13/site-packages/fastapi/applications.py", line 1222, in __call__
+  |     await super().__call__(scope, receive, send)
+  |   File "/usr/local/lib/python3.13/site-packages/starlette/applications.py", line 96, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/errors.py", line 164, in __call__
+  |     await self.app(scope, receive, _send)
+  |   File "/usr/local/lib/python3.13/site-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+  |     await self.app(scope, receive, send)
+  |   File "/usr/local/lib/python3.13/site-packages/fastapi/_body_limit.py", line 80, in __call__
+  |     await self.app(scope, receive, send)
+  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/base.py", line 202, in __call__
+  |     async with create_collapsing_task_group() as task_group:
+  |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  |   File "/usr/local/lib/python3.13/contextlib.py", line 235, in __aexit__
+  |     await self.gen.athrow(value)
+  |   File "/usr/local/lib/python3.13/site-packages/starlette/_utils.py", line 104, in create_collapsing_task_group
+  |     async with anyio.create_task_group() as tg:
+  |                ~~~~~~~~~~~~~~~~~~~~~~~^^
+  |   File "/usr/local/lib/python3.13/site-packages/anyio/_backends/_asyncio.py", line 871, in __aexit__
+  |     raise BaseExceptionGroup(
+  |         "unhandled errors in a TaskGroup", self._exceptions
+  |     ) from None
+  | BaseExceptionGroup: unhandled errors in a TaskGroup (2 sub-exceptions)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/base.py", line 158, in call_next
+    |     message = await recv_stream.receive()
+    |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/usr/local/lib/python3.13/site-packages/anyio/streams/memory.py", line 143, in receive
+    |     raise EndOfStream from None
+    | anyio.EndOfStream
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "/usr/local/lib/python3.13/site-packages/starlette/_utils.py", line 105, in create_collapsing_task_group
+    |     yield tg
+    |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/base.py", line 203, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/app/edumind/api.py", line 75, in local_only
+    |     response = await call_next(request)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/base.py", line 180, in call_next
+    |     raise RuntimeError("No response returned.")
+    | RuntimeError: No response returned.
+    +---------------- 2 ----------------
+    | Traceback (most recent call last):
+    |   File "/app/tests/test_ingestion.py", line 55, in unexpected
+    |     pytest.fail("查询过程中不应重新切分、建立索引或读取整个知识库")
+    |     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | Failed: 查询过程中不应重新切分、建立索引或读取整个知识库
+    +------------------------------------
+=========================== short test summary info ============================
+FAILED tests/test_ingestion.py::test_no_online_import_and_restart - BaseExcep...
+1 failed, 166 passed in 15.09s

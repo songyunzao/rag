@@ -1,0 +1,157 @@
+{
+  "utc": "2026-12-24T15:14:18.382975+08:00",
+  "rows": [
+    {
+      "case": "holdout-9",
+      "question": "我把菜园铺草皮的面积写成了米。按学习手册，错题本里要填哪几栏？这题选单位的理由怎么写？",
+      "previous_question": "",
+      "ids": [
+        "3cbe18a519eab8cd7d62e147-1-3",
+        "851513d8618bdc92a9d222b2-1-4",
+        "851513d8618bdc92a9d222b2-1-3"
+      ],
+      "warning": "",
+      "trace": {
+        "document_store": "mysql",
+        "query_cache": "hit",
+        "vector_store": "qdrant",
+        "indexed_points": 0,
+        "hierarchy": true,
+        "parents": 56,
+        "segments": 56,
+        "probes": [
+          "我把菜园铺草皮的面积写成了米",
+          "按学习手册，错题本里要填哪几栏",
+          "这题选单位的理由怎么写？",
+          "学习手册 错题本 填写栏目",
+          "单位选择 理由 怎么写 错题本"
+        ],
+        "rewrite_status": "deepseek",
+        "rerank_status": "off",
+        "rewrite_ms": 747.56,
+        "rerank_ms": 0,
+        "candidates": 8
+      }
+    },
+    {
+      "case": "holdout-15",
+      "question": "数学课想先花九块钱试试，跟买半年卡相比，各能用多少天？试听能看到哪一章？",
+      "previous_question": "",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-2",
+        "025efe6c836c8fba798c260c-1-3",
+        "36f7e4997622fa29466e850b-1-1"
+      ],
+      "warning": "DeepSeek 改写已回退（改写引入新数字），已保留本地检索结果。",
+      "trace": {
+        "document_store": "mysql",
+        "query_cache": "hit",
+        "vector_store": "qdrant",
+        "indexed_points": 0,
+        "hierarchy": true,
+        "parents": 56,
+        "segments": 56,
+        "probes": [
+          "数学课想先花九块钱试试，跟买半年卡相比，各能用多少天",
+          "试听能看到哪一章？"
+        ],
+        "rewrite_status": "fallback",
+        "rerank_status": "off",
+        "rewrite_ms": 868.82,
+        "rerank_ms": 0,
+        "rewrite_reason": "改写引入新数字",
+        "candidates": 3
+      }
+    },
+    {
+      "case": "fresh-4",
+      "question": "想每个月找老师解答数学问题，该买哪个编号的卡？按学习手册的安排，周末做完题要把什么带去答疑？",
+      "previous_question": "",
+      "ids": [
+        "025efe6c836c8fba798c260c-1-1",
+        "3cbe18a519eab8cd7d62e147-1-4",
+        "025efe6c836c8fba798c260c-1-2"
+      ],
+      "warning": "",
+      "trace": {
+        "document_store": "mysql",
+        "query_cache": "hit",
+        "vector_store": "qdrant",
+        "indexed_points": 0,
+        "hierarchy": true,
+        "parents": 56,
+        "segments": 56,
+        "probes": [
+          "想每个月找老师解答数学问题，该买哪个编号的卡",
+          "按学习手册的安排，周末做完题要把什么带去答疑？",
+          "数学答疑卡 商品编号 每月 老师解答",
+          "学习手册 周末做题 答疑 需要带什么"
+        ],
+        "rewrite_status": "deepseek",
+        "rerank_status": "off",
+        "rewrite_ms": 1062.16,
+        "rerank_ms": 0,
+        "candidates": 7
+      }
+    },
+    {
+      "case": "fresh-16",
+      "question": "全班都用一米的尺子，一组把它分成十等份，另一组分成一百等份。两组各取一份，分别用小数怎么写，单位都用米？",
+      "previous_question": "",
+      "ids": [
+        "0082dd1707b3f3b054c1384d-1-2",
+        "0082dd1707b3f3b054c1384d-1-1",
+        "0082dd1707b3f3b054c1384d-1-3"
+      ],
+      "warning": "",
+      "trace": {
+        "document_store": "mysql",
+        "query_cache": "hit",
+        "vector_store": "qdrant",
+        "indexed_points": 0,
+        "hierarchy": true,
+        "parents": 56,
+        "segments": 56,
+        "probes": [
+          "全班都用一米的尺子，一组把它分成十等份，另一组分成一百等份",
+          "两组各取一份，分别用小数怎么写，单位都用米？",
+          "一米尺子分成十等份取一份用小数表示是多少米",
+          "一米尺子分成一百等份取一份用小数表示是多少米"
+        ],
+        "rewrite_status": "deepseek",
+        "rerank_status": "off",
+        "rewrite_ms": 649.49,
+        "rerank_ms": 0,
+        "candidates": 8
+      }
+    },
+    {
+      "case": "fresh-20",
+      "question": "那配套的实验器材是寄到家里，还是要家长自己买？",
+      "previous_question": "科学年卡里的实验演示从哪里打开？",
+      "ids": [
+        "d05d1ff8e69cd1e1a9b636f9-1-1"
+      ],
+      "warning": "DeepSeek 改写已回退（改写涉及受限主题），已保留本地检索结果。",
+      "trace": {
+        "document_store": "mysql",
+        "query_cache": "hit",
+        "vector_store": "qdrant",
+        "indexed_points": 0,
+        "hierarchy": true,
+        "parents": 56,
+        "segments": 56,
+        "probes": [
+          "那配套的实验器材是寄到家里，还是要家长自己买？"
+        ],
+        "rewrite_status": "fallback",
+        "rerank_status": "off",
+        "rewrite_ms": 548.56,
+        "rerank_ms": 0,
+        "rewrite_reason": "改写涉及受限主题",
+        "candidates": 1
+      }
+    }
+  ],
+  "purpose": "rewrite-only"
+}

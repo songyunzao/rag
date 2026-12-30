@@ -1,0 +1,396 @@
+{
+  "ragas_version": "0.4.4",
+  "metrics": [
+    "id_based_context_precision",
+    "id_based_context_recall"
+  ],
+  "empty_precision": "raw null; project macro counts empty retrieval as zero",
+  "baseline": {
+    "macro": {
+      "count": 21,
+      "precision": 0.43651,
+      "recall": 0.90476
+    },
+    "local": {
+      "count": 21,
+      "precision": 0.43651,
+      "recall": 0.90476,
+      "full": {
+        "hit": 19,
+        "total": 21,
+        "rate": 0.90476
+      }
+    },
+    "matches": true,
+    "failed": [],
+    "raw_precision_nonempty": 0.48246,
+    "nonempty": 19,
+    "empty": [
+      "phase3_blind-18",
+      "phase3_holdout-2"
+    ],
+    "rows": [
+      {
+        "case": "phase3_blind-1",
+        "returned": 3,
+        "gold": 2,
+        "raw_precision": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-2",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-3",
+        "returned": 2,
+        "gold": 1,
+        "raw_precision": 0.5,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-4",
+        "returned": 1,
+        "gold": 1,
+        "raw_precision": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-5",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-6",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-7",
+        "returned": 3,
+        "gold": 2,
+        "raw_precision": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-8",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-9",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-17",
+        "returned": 1,
+        "gold": 1,
+        "raw_precision": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-18",
+        "returned": 0,
+        "gold": 1,
+        "raw_precision": null,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      {
+        "case": "phase3_blind-19",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-20",
+        "returned": 2,
+        "gold": 1,
+        "raw_precision": 0.5,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-21",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-1",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-2",
+        "returned": 0,
+        "gold": 1,
+        "raw_precision": null,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      {
+        "case": "phase3_holdout-3",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-4",
+        "returned": 3,
+        "gold": 2,
+        "raw_precision": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-8",
+        "returned": 2,
+        "gold": 1,
+        "raw_precision": 0.5,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-9",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-10",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      }
+    ]
+  },
+  "enhanced": {
+    "macro": {
+      "count": 21,
+      "precision": 0.5,
+      "recall": 1.0
+    },
+    "local": {
+      "count": 21,
+      "precision": 0.5,
+      "recall": 1.0,
+      "full": {
+        "hit": 21,
+        "total": 21,
+        "rate": 1.0
+      }
+    },
+    "matches": true,
+    "failed": [],
+    "raw_precision_nonempty": 0.5,
+    "nonempty": 21,
+    "empty": [],
+    "rows": [
+      {
+        "case": "phase3_blind-1",
+        "returned": 3,
+        "gold": 2,
+        "raw_precision": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-2",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-3",
+        "returned": 2,
+        "gold": 1,
+        "raw_precision": 0.5,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-4",
+        "returned": 1,
+        "gold": 1,
+        "raw_precision": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-5",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-6",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-7",
+        "returned": 3,
+        "gold": 2,
+        "raw_precision": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-8",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-9",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-17",
+        "returned": 1,
+        "gold": 1,
+        "raw_precision": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-18",
+        "returned": 1,
+        "gold": 1,
+        "raw_precision": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-19",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-20",
+        "returned": 2,
+        "gold": 1,
+        "raw_precision": 0.5,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_blind-21",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-1",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-2",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-3",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-4",
+        "returned": 3,
+        "gold": 2,
+        "raw_precision": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-8",
+        "returned": 2,
+        "gold": 1,
+        "raw_precision": 0.5,
+        "precision": 0.5,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-9",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      {
+        "case": "phase3_holdout-10",
+        "returned": 3,
+        "gold": 1,
+        "raw_precision": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      }
+    ]
+  },
+  "input_sha256": "586a18c9a8e4d7e59777a2fcb56a74115d38953d89bdc8753216c110ff4f3348"
+}

@@ -1,0 +1,148 @@
+{
+  "documents": 15,
+  "results": [
+    {
+      "question": "学习机买的数学半年卡，换到手机后我用哪个账号登录？账号没错，刷新过课程列表还空着，该找谁？",
+      "query": "学习机买的数学半年卡，换到手机后我用哪个账号登录？账号没错，刷新过课程列表还空着，该找谁？",
+      "mode": "cloud",
+      "elapsed_ms": 3596.11,
+      "sources": [
+        "跨设备学习与播放规则.md",
+        "课堂使用答疑.md",
+        "跨设备学习与播放规则.md"
+      ],
+      "trace": {
+        "rule_ms": 0,
+        "document_store": "mysql",
+        "query_cache": "miss",
+        "vector_store": "qdrant",
+        "indexed_points": 0,
+        "embedding_ms": 272.36,
+        "vector_ms": 7.66,
+        "keyword_ms": 0.14,
+        "keyword_hits": 20,
+        "vector_hits": 20,
+        "fusion_ms": 0.66,
+        "fusion_hits": 3,
+        "hierarchy": true,
+        "parents": 56,
+        "segments": 56,
+        "probes": [
+          "学习机买的数学半年卡，换到手机后我用哪个账号登录",
+          "账号没错，刷新过课程列表还空着，该找谁？",
+          "学习机数学半年卡换到手机后用哪个账号登录",
+          "学习机课程列表为空刷新无效该找谁"
+        ],
+        "rewrite_status": "deepseek",
+        "rerank_status": "qwen3-rerank",
+        "rewrite_ms": 593.09,
+        "rerank_ms": 256.22,
+        "candidates": 4,
+        "rerank_cache": "miss",
+        "rerank_calls": 1,
+        "parent_ms": 19.82,
+        "parent_rows": 3,
+        "memory_ms": 6.64,
+        "prompt_ms": 0.32
+      },
+      "quality": {
+        "evidence": "sufficient",
+        "verifier": "passed",
+        "evidence_ms": 599.28,
+        "draft_ms": 722.16,
+        "verify_ms": 1039.84,
+        "unsupported": 0,
+        "used_ids": [
+          1,
+          2
+        ],
+        "calls": 3,
+        "decision": "answer",
+        "reason": "逐条核对了引用和原文"
+      },
+      "memory": {
+        "recent_turns": 1,
+        "tokens": 133,
+        "summarized": false,
+        "saved": 0,
+        "recalled": 0,
+        "warning": "",
+        "budget": 15000,
+        "read_ms": 1.22,
+        "summary_count": 0,
+        "compressed_tokens": 0,
+        "compression_ms": null
+      },
+      "generation_ms": 722.16,
+      "compressing_event": false
+    },
+    {
+      "question": "数学年卡多少钱？",
+      "query": "数学年卡多少钱？",
+      "mode": "offline",
+      "elapsed_ms": 53.01,
+      "sources": [
+        "数学课程卡.md"
+      ],
+      "trace": {
+        "rule_ms": 0,
+        "document_store": "mysql",
+        "query_cache": "bypass",
+        "vector_store": "none",
+        "indexed_points": 0,
+        "keyword_ms": 0.06,
+        "keyword_hits": 20,
+        "parent_ms": 17.99,
+        "parent_rows": 1,
+        "prompt_ms": 0.21
+      },
+      "memory": {
+        "recent_turns": 1,
+        "tokens": 94,
+        "summarized": false,
+        "saved": 0,
+        "recalled": 0,
+        "warning": "",
+        "budget": 15000,
+        "read_ms": 1.15,
+        "summary_count": 0,
+        "compressed_tokens": 0,
+        "compression_ms": null
+      },
+      "compressing_event": false
+    },
+    {
+      "question": "ZyXq7475477799",
+      "query": "ZyXq7475477799",
+      "mode": "refused",
+      "elapsed_ms": 20.67,
+      "sources": [],
+      "trace": {
+        "rule_ms": 0.01,
+        "document_store": "mysql",
+        "query_cache": "bypass",
+        "vector_store": "none",
+        "indexed_points": 0,
+        "keyword_ms": 0.04,
+        "keyword_hits": 0,
+        "parent_rows": 0,
+        "prompt_ms": 0.32
+      },
+      "memory": {
+        "recent_turns": 1,
+        "tokens": 94,
+        "summarized": false,
+        "saved": 0,
+        "recalled": 0,
+        "warning": "",
+        "budget": 15000,
+        "read_ms": 2.26,
+        "summary_count": 0,
+        "compressed_tokens": 0,
+        "compression_ms": null
+      },
+      "compressing_event": false
+    }
+  ],
+  "guarded_restore": true
+}

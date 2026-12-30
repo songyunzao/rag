@@ -1,0 +1,189 @@
+{
+  "time": "2026-12-24T13:01:59.539Z",
+  "engine": "Microsoft Edge headless (Playwright)",
+  "ok": true,
+  "checks": {
+    "answer1": true,
+    "cache1": true,
+    "trace1": true,
+    "answer2": true,
+    "cache2": true,
+    "trace2": true,
+    "compare": true,
+    "sources": true
+  },
+  "errors": [],
+  "askRequests": 2,
+  "ask1": {
+    "payload": {
+      "question": "纸飞机试飞了 4 米、5 米和 9 米，平均飞了多少米？",
+      "top_k": 3,
+      "method": "hybrid",
+      "generate": true,
+      "hierarchy": true,
+      "rewrite_llm": false,
+      "rerank": true,
+      "cache_rerank": true
+    },
+    "answer": "纸飞机三次试飞的平均距离是 **6 米**，计算为 (4 + 5 + 9) ÷ 3 = 6 米 [1]。原文也说明，虽然三次试飞都没有刚好飞到 6 米，这个平均数仍然正确 [3]。",
+    "done": {
+      "type": "done",
+      "mode": "cloud",
+      "warning": "",
+      "elapsed_ms": 2012.03
+    },
+    "method": "hybrid",
+    "query": "纸飞机试飞了 4 米、5 米和 9 米，平均飞了多少米？",
+    "embedding": "text-embedding-v3",
+    "trace": {
+      "document_store": "mysql",
+      "query_cache": "miss",
+      "vector_store": "qdrant",
+      "indexed_points": 0,
+      "hierarchy": true,
+      "parents": 56,
+      "segments": 56,
+      "probes": [],
+      "rewrite_status": "off",
+      "rerank_status": "qwen3-rerank",
+      "rewrite_ms": 0,
+      "rerank_ms": 372.98,
+      "candidates": 8,
+      "rerank_cache": "miss",
+      "rerank_calls": 1
+    },
+    "warning": "",
+    "sources": [
+      {
+        "id": "136efe5f7eb191b4f04b41a7-1-1",
+        "name": "数学第六课 平均数与纸飞机.md",
+        "location": "第 2 节",
+        "score": 1.365689,
+        "rerank_score": 0.971269946338158
+      },
+      {
+        "id": "136efe5f7eb191b4f04b41a7-1-4",
+        "name": "数学第六课 平均数与纸飞机.md",
+        "location": "第 5 节",
+        "score": 1.412926,
+        "rerank_score": 0.9699928692739357
+      },
+      {
+        "id": "136efe5f7eb191b4f04b41a7-1-2",
+        "name": "数学第六课 平均数与纸飞机.md",
+        "location": "第 3 节",
+        "score": 1.350072,
+        "rerank_score": 0.9664108612673004
+      }
+    ]
+  },
+  "ask2": {
+    "payload": {
+      "question": "纸飞机试飞了 4 米、5 米和 9 米，平均飞了多少米？",
+      "top_k": 3,
+      "method": "hybrid",
+      "generate": true,
+      "hierarchy": true,
+      "rewrite_llm": false,
+      "rerank": true,
+      "cache_rerank": true
+    },
+    "answer": "纸飞机三次试飞的平均距离是 **6 米**，计算为 (4 + 5 + 9) ÷ 3 = 6 米 [1]。原文也说明，虽然三次试飞都没有刚好飞到 6 米，这个平均数仍然正确 [3]。",
+    "done": {
+      "type": "done",
+      "mode": "cloud",
+      "warning": "",
+      "elapsed_ms": 1206.02
+    },
+    "method": "hybrid",
+    "query": "纸飞机试飞了 4 米、5 米和 9 米，平均飞了多少米？",
+    "embedding": "text-embedding-v3",
+    "trace": {
+      "document_store": "mysql",
+      "query_cache": "hit",
+      "vector_store": "qdrant",
+      "indexed_points": 0,
+      "hierarchy": true,
+      "parents": 56,
+      "segments": 56,
+      "probes": [],
+      "rewrite_status": "off",
+      "rerank_status": "qwen3-rerank",
+      "rewrite_ms": 0,
+      "rerank_ms": 0.58,
+      "candidates": 8,
+      "rerank_cache": "hit",
+      "rerank_calls": 0
+    },
+    "warning": "",
+    "sources": [
+      {
+        "id": "136efe5f7eb191b4f04b41a7-1-1",
+        "name": "数学第六课 平均数与纸飞机.md",
+        "location": "第 2 节",
+        "score": 1.365689,
+        "rerank_score": 0.971269946338158
+      },
+      {
+        "id": "136efe5f7eb191b4f04b41a7-1-4",
+        "name": "数学第六课 平均数与纸飞机.md",
+        "location": "第 5 节",
+        "score": 1.412926,
+        "rerank_score": 0.9699928692739357
+      },
+      {
+        "id": "136efe5f7eb191b4f04b41a7-1-2",
+        "name": "数学第六课 平均数与纸飞机.md",
+        "location": "第 3 节",
+        "score": 1.350072,
+        "rerank_score": 0.9664108612673004
+      }
+    ]
+  },
+  "compare": {
+    "method": "hybrid",
+    "query": "纸飞机试飞了 4 米、5 米和 9 米，平均飞了多少米？",
+    "embedding": "text-embedding-v3",
+    "trace": {
+      "document_store": "mysql",
+      "query_cache": "hit",
+      "vector_store": "qdrant",
+      "indexed_points": 0,
+      "hierarchy": true,
+      "parents": 56,
+      "segments": 56,
+      "probes": [],
+      "rewrite_status": "off",
+      "rerank_status": "qwen3-rerank",
+      "rewrite_ms": 0,
+      "rerank_ms": 0.64,
+      "candidates": 8,
+      "rerank_cache": "hit",
+      "rerank_calls": 0
+    },
+    "warning": "",
+    "sources": [
+      {
+        "id": "136efe5f7eb191b4f04b41a7-1-1",
+        "name": "数学第六课 平均数与纸飞机.md",
+        "location": "第 2 节",
+        "score": 1.365689,
+        "rerank_score": 0.971269946338158
+      },
+      {
+        "id": "136efe5f7eb191b4f04b41a7-1-4",
+        "name": "数学第六课 平均数与纸飞机.md",
+        "location": "第 5 节",
+        "score": 1.412926,
+        "rerank_score": 0.9699928692739357
+      },
+      {
+        "id": "136efe5f7eb191b4f04b41a7-1-2",
+        "name": "数学第六课 平均数与纸飞机.md",
+        "location": "第 3 节",
+        "score": 1.350072,
+        "rerank_score": 0.9664108612673004
+      }
+    ]
+  }
+}

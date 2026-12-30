@@ -1,0 +1,76 @@
+.labHost:not([hidden]){display:flex;flex:1;min-height:0}
+.questionLine,.answerFoot,.answerTools,.editNotice,.summarySaved,.compactSettings{display:flex;align-items:center;gap:8px}
+.questionLine{justify-content:flex-end;margin-bottom:20px}
+.questionLine .question{margin:0}
+.answerFoot{flex-wrap:wrap;justify-content:space-between}
+.answerTools{gap:2px;margin-left:auto}
+.answerTools button,.answerTool{color:#647770;font-size:12px;min-width:32px;min-height:32px;padding:5px;border-radius:8px}
+.answerTools button:hover,.answerTool:hover,.answerTools button[aria-pressed=true]{background:#e2f0e7;color:var(--green)}
+.answerTools button[aria-pressed=true] svg{fill:#bddfcc}
+.answerTools svg.lucide,.answerTool svg.lucide,.editNotice svg.lucide,.summarySaved svg.lucide,.otherBusy svg.lucide{width:16px;height:16px}
+.answerFoot .chips{gap:7px}
+.answerFoot .chips button{gap:5px}
+.answerFoot .chips button span{margin-left:-5px}
+.answerFoot .chips .routeButton{background:#e6f3ea;color:#12604a;border-color:#c4e2d1;font-weight:600}
+.answerFoot .chips .routeButton:hover{background:#d4eadb}
+.answerLogo{font-size:15px}
+.answerLogo small{font-size:12px;font-weight:400;line-height:1.5}
+.noReplay,.summarySaved,.otherBusy,.editNotice{font-size:13px;line-height:1.6;color:var(--green);margin-bottom:10px}
+.noReplay{display:block;color:var(--muted)}
+.editNotice button{padding:4px;margin-left:auto}
+.compactSettings{flex-wrap:wrap;justify-content:space-between;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.retrievalOptions .compactSettings label{padding:7px;border:0;font-size:14px;align-items:center;gap:5px}
+.retrievalOptions .compactSettings input{margin:0}
+.prose{white-space:normal;line-height:1.82}
+.prose p,.prose li{color:inherit;font-size:inherit;line-height:inherit}
+.prose p,.prose ol,.prose ul,.prose blockquote,.answerGrid,.codeBlock{margin:10px 0}
+.prose :is(ul,ol){padding-left:1.55em}
+.prose li+li{margin-top:5px}
+.prose li::marker{color:#247058}
+.prose :is(h1,h2,h3,h4,h5,h6){line-height:1.5;margin:19px 0 7px;font-size:1.08em;font-weight:650;color:#153d30}
+.prose :is(h1,h2){font-size:1.18em}
+.prose>:first-child{margin-top:0}
+.prose>:last-child{margin-bottom:0}
+.prose a{color:#13634e;text-underline-offset:3px}
+.prose blockquote{border-left:3px solid #95bfac;padding-left:14px;color:#4e685e}
+.prose hr{border:none;border-top:1px solid var(--line);margin:18px 0}
+.prose :not(pre)>code{background:#eaf1eb;color:#16523f;padding:2px 5px;border-radius:5px;font-size:.9em;white-space:pre-wrap}
+.answerGrid{overflow:auto;border:1px solid #dce4dc;border-radius:11px;background:white}
+.answerGrid table{border-collapse:collapse;width:100%;font-size:.94em;line-height:1.65;text-align:left}
+.answerGrid :is(th,td){padding:9px 14px;border-bottom:1px solid #e1e9e2;min-width:6.5em;vertical-align:top;word-break:normal}
+.answerGrid th{background:#edf4ee;color:#235545;white-space:nowrap}
+.answerGrid tbody tr:last-child td{border-bottom:0}
+.answerGrid tbody tr:nth-child(even){background:#fafbf9}
+.codeBlock{color:#deeee5;border-radius:12px;overflow:hidden;background:#1a302c}
+.codeBlock>.row{background:#28413c;padding:7px 14px;color:#d3e2dc;font-size:12px}
+.codeBlock button{padding:3px 4px}
+.codeBlock svg.lucide{width:14px;height:14px}
+.codeBlock pre{white-space:pre;overflow:auto;margin:0;background:none;tab-size:4;font-family:Consolas,monospace}
+.hljs-comment,.hljs-quote{color:#a1b6ae}
+.hljs-keyword,.hljs-selector-tag,.hljs-built_in{color:#f5ab8b}
+.hljs-number,.hljs-attr,.hljs-literal{color:#e4cafc}
+.hljs-string,.hljs-regexp{color:#bfe59c}
+.hljs-title,.hljs-name,.hljs-type{color:#8ddfdb}
+@media(max-width:660px){
+  .answerLogo{gap:7px}
+  .answerLogo svg{flex:none}
+  .answerFoot{gap:4px}
+  .answerFoot .chips{gap:5px}
+  .answerFoot .chips button{padding:7px 9px}
+  .answerFoot .chips button span{display:none}
+  .answerTools{gap:6px}
+  .answerTools button,.answerTool{min-width:34px;min-height:35px}
+  .answerGrid :is(th,td){padding:8px 10px}
+  .questionLine{margin-bottom:16px}
+  .turn{margin-bottom:22px}
+  .answer{font-size:15px}
+  footer{padding:7px 14px 10px;line-height:1.45}
+}
+@media(max-width:380px){
+  .workspaceTools .mode{white-space:nowrap}
+  header .crumb{display:none}
+  .answerFoot .chips button:not(.routeButton) svg{display:none}
+  .bar .pill{padding:7px 5px}
+  .bar .send{width:36px;height:36px}
+}
+@media(prefers-reduced-motion:reduce){.app *{transition:none!important;animation:none!important}}

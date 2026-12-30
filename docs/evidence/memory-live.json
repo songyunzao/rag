@@ -1,0 +1,423 @@
+{
+  "time_utc": "2026-12-25T07:40:54.021076+00:00",
+  "environment": "Windows 本机隔离 FastAPI TestClient，样例文件库，Redis 5.0.14.1，Qdrant 1.15.5，真实云模型",
+  "status": {
+    "admin": true,
+    "admin_enabled": false,
+    "memory_available": true,
+    "long_memory_available": true,
+    "document_store": "file",
+    "mode": "cloud",
+    "model": "deepseek-flash",
+    "cloud_embedding": true,
+    "guard_available": true,
+    "rewrite_available": true,
+    "rerank_available": true,
+    "documents": 15,
+    "chunks": 56,
+    "embedding": "text-embedding-v3"
+  },
+  "comparison": [
+    {
+      "history": [
+        "数学年卡多少钱？",
+        "数学半年卡多少钱？"
+      ],
+      "prices": [
+        360,
+        210
+      ],
+      "before": {
+        "question": "这两张卡的价格有什么区别？",
+        "query": "数学 半年卡 这两张卡的价格有什么区别？",
+        "answer": "结论：原文只提供了“数学半年卡”这一张卡的价格信息，没有提供另一张卡的价格，因此无法比较两张卡的价格区别。\n\n- 数学半年卡：商品编号 SQ-M06，售价 210 元，自激活日起有效 180 天 [1]。\n- 另一张卡：缺少其名称、卡种及价格信息，无法与数学半年卡逐项对比 [1]。",
+        "mode": "cloud",
+        "ms": 2001.21,
+        "memory": null,
+        "warning": "",
+        "sources": [
+          "星桥学堂数学课程卡（虚构教学案例） / 数学半年卡的价格和权益"
+        ],
+        "trace": {
+          "vector_store": "qdrant",
+          "rerank_status": "skipped",
+          "rerank_calls": 0,
+          "query_cache": "miss"
+        },
+        "both_prices": false
+      },
+      "after": {
+        "question": "这两张卡的价格有什么区别？",
+        "query": "数学 年卡 半年卡 这两张卡的价格有什么区别？",
+        "answer": "结论：数学年卡比半年卡贵 150 元，年卡售价 360 元，半年卡售价 210 元。\n\n- 数学年卡：售价 360 元，有效 365 天 [2]\n- 数学半年卡：售价 210 元，有效 180 天 [1]\n- 价格差：360 − 210 = 150 元 [1][2]",
+        "mode": "cloud",
+        "ms": 3240.82,
+        "memory": {
+          "recent_turns": 3,
+          "tokens": 285,
+          "summarized": false,
+          "saved": 0,
+          "recalled": 0,
+          "warning": ""
+        },
+        "warning": "",
+        "sources": [
+          "星桥学堂数学课程卡（虚构教学案例） / 数学半年卡的价格和权益",
+          "星桥学堂数学课程卡（虚构教学案例） / 数学年卡的价格和权益"
+        ],
+        "trace": {
+          "vector_store": "qdrant",
+          "rerank_status": "qwen3-rerank",
+          "rerank_calls": 1,
+          "query_cache": "miss"
+        },
+        "both_prices": true
+      },
+      "both_turns_in_prompt": true
+    },
+    {
+      "history": [
+        "数学半年卡多少钱？",
+        "数学年卡多少钱？"
+      ],
+      "prices": [
+        360,
+        210
+      ],
+      "before": {
+        "question": "这两张卡的价格有什么区别？",
+        "query": "数学 年卡 这两张卡的价格有什么区别？",
+        "answer": "结论：原文只提供了“数学年卡”一张卡的价格信息，没有提供另一张卡的价格，因此无法比较两张卡的价格区别。\n\n- 数学年卡：商品编号 SQ-M12，售价 360 元，自激活日起有效 365 天 [1]。\n- 另一张卡：原文未提及卡名、商品编号或售价，缺少其价格依据，无法对比 [1]。",
+        "mode": "cloud",
+        "ms": 2760.79,
+        "memory": null,
+        "warning": "",
+        "sources": [
+          "星桥学堂数学课程卡（虚构教学案例） / 数学年卡的价格和权益"
+        ],
+        "trace": {
+          "vector_store": "qdrant",
+          "rerank_status": "skipped",
+          "rerank_calls": 0,
+          "query_cache": "miss"
+        },
+        "both_prices": false
+      },
+      "after": {
+        "question": "这两张卡的价格有什么区别？",
+        "query": "数学 半年卡 年卡 这两张卡的价格有什么区别？",
+        "answer": "结论：数学年卡比半年卡贵 150 元，年卡售价 360 元，半年卡售价 210 元。\n\n- 数学年卡：售价 360 元，有效 365 天 [1]。\n- 数学半年卡：售价 210 元，有效 180 天 [2]。\n- 价格差：360 − 210 = 150 元，年卡更贵 [1][2]。",
+        "mode": "cloud",
+        "ms": 3995.05,
+        "memory": {
+          "recent_turns": 3,
+          "tokens": 293,
+          "summarized": false,
+          "saved": 0,
+          "recalled": 0,
+          "warning": ""
+        },
+        "warning": "",
+        "sources": [
+          "星桥学堂数学课程卡（虚构教学案例） / 数学年卡的价格和权益",
+          "星桥学堂数学课程卡（虚构教学案例） / 数学半年卡的价格和权益"
+        ],
+        "trace": {
+          "vector_store": "qdrant",
+          "rerank_status": "qwen3-rerank",
+          "rerank_calls": 1,
+          "query_cache": "miss"
+        },
+        "both_prices": true
+      },
+      "both_turns_in_prompt": true
+    },
+    {
+      "history": [
+        "科学年卡多少钱？",
+        "科学半年卡多少钱？"
+      ],
+      "prices": [
+        320,
+        190
+      ],
+      "before": {
+        "question": "这两张卡的价格有什么区别？",
+        "query": "科学 半年卡 这两张卡的价格有什么区别？",
+        "answer": "结论：原文只提供了“科学半年卡”这一张卡的价格信息，没有提供另一张卡的价格，因此无法比较两张卡的价格区别。\n\n- 科学半年卡：商品编号 SQ-S06，售价 190 元，自激活日起有效 180 天 [1]。\n- 另一张卡：原文未提及卡名、商品编号或售价，缺少其价格依据，无法对比 [1]。",
+        "mode": "cloud",
+        "ms": 2581.72,
+        "memory": null,
+        "warning": "",
+        "sources": [
+          "星桥学堂科学课程卡（虚构教学案例） / 科学半年卡的价格和权益"
+        ],
+        "trace": {
+          "vector_store": "qdrant",
+          "rerank_status": "skipped",
+          "rerank_calls": 0,
+          "query_cache": "miss"
+        },
+        "both_prices": false
+      },
+      "after": {
+        "question": "这两张卡的价格有什么区别？",
+        "query": "科学 年卡 半年卡 这两张卡的价格有什么区别？",
+        "answer": "结论：科学年卡比科学半年卡贵 130 元。\n\n- 科学年卡：售价 320 元 [2]\n- 科学半年卡：售价 190 元 [1]\n- 差价：320 − 190 = 130 元（依据上述两项价格计算）",
+        "mode": "cloud",
+        "ms": 3028.32,
+        "memory": {
+          "recent_turns": 3,
+          "tokens": 252,
+          "summarized": false,
+          "saved": 0,
+          "recalled": 0,
+          "warning": ""
+        },
+        "warning": "",
+        "sources": [
+          "星桥学堂科学课程卡（虚构教学案例） / 科学半年卡的价格和权益",
+          "星桥学堂科学课程卡（虚构教学案例） / 科学年卡的价格和权益"
+        ],
+        "trace": {
+          "vector_store": "qdrant",
+          "rerank_status": "qwen3-rerank",
+          "rerank_calls": 1,
+          "query_cache": "miss"
+        },
+        "both_prices": true
+      },
+      "both_turns_in_prompt": true
+    },
+    {
+      "history": [
+        "科学半年卡多少钱？",
+        "科学年卡多少钱？"
+      ],
+      "prices": [
+        320,
+        190
+      ],
+      "before": {
+        "question": "这两张卡的价格有什么区别？",
+        "query": "科学 年卡 这两张卡的价格有什么区别？",
+        "answer": "结论：原文只提供了“科学年卡”的价格，没有提供另一张卡的价格，因此无法比较两张卡的价格区别。\n\n- 科学年卡：售价 320 元，商品编号 SQ-S12，自激活日起有效 365 天 [1]。\n- 另一张卡：缺少其名称和价格信息，无法与科学年卡对比 [1]。",
+        "mode": "cloud",
+        "ms": 1982.84,
+        "memory": null,
+        "warning": "",
+        "sources": [
+          "星桥学堂科学课程卡（虚构教学案例） / 科学年卡的价格和权益"
+        ],
+        "trace": {
+          "vector_store": "qdrant",
+          "rerank_status": "skipped",
+          "rerank_calls": 0,
+          "query_cache": "miss"
+        },
+        "both_prices": false
+      },
+      "after": {
+        "question": "这两张卡的价格有什么区别？",
+        "query": "科学 半年卡 年卡 这两张卡的价格有什么区别？",
+        "answer": "科学半年卡和年卡的价格区别如下：\n\n- **科学半年卡**：售价 190 元 [2]\n- **科学年卡**：售价 320 元 [1]\n\n年卡比半年卡贵 130 元（320 − 190）。",
+        "mode": "cloud",
+        "ms": 2967.28,
+        "memory": {
+          "recent_turns": 3,
+          "tokens": 247,
+          "summarized": false,
+          "saved": 0,
+          "recalled": 0,
+          "warning": ""
+        },
+        "warning": "",
+        "sources": [
+          "星桥学堂科学课程卡（虚构教学案例） / 科学年卡的价格和权益",
+          "星桥学堂科学课程卡（虚构教学案例） / 科学半年卡的价格和权益"
+        ],
+        "trace": {
+          "vector_store": "qdrant",
+          "rerank_status": "qwen3-rerank",
+          "rerank_calls": 1,
+          "query_cache": "miss"
+        },
+        "both_prices": true
+      },
+      "both_turns_in_prompt": true
+    }
+  ],
+  "compression": [
+    {
+      "total_saved": 69,
+      "tokens_before": 12116,
+      "tokens_after": 7483,
+      "turns_before": 68,
+      "turns_after": 41,
+      "summary": "用户喜欢通过生活中的例子学习数学。咨询了星桥数学年卡 SQ-M12（360元，365天，含月度答疑）、数学半年卡 SQ-M06（210元，180天，不含月度答疑）、数学体验卡 SQ-M01（9元，7天）、科学年卡 SQ-S12（320元，365天，含实验演示）和科学半年卡 SQ-S06（190元，180天，不含实验演示）。还询问了有效期起算、设备切换与同时播放限制、课程列表为空、离线续播、无声音排查、关闭字幕、重复观看等问题，以及菜园周长面积、分数、小数、水的变化、恐龙灭绝等课程内容。尚未决定购买哪张卡。",
+      "trigger": {
+        "question": "数学年卡多少钱？",
+        "query": "数学年卡多少钱？",
+        "answer": "数学年卡售价 360 元 [1]。",
+        "mode": "cloud",
+        "ms": 3841.49,
+        "memory": {
+          "recent_turns": 41,
+          "tokens": 7483,
+          "summarized": true,
+          "saved": 1,
+          "recalled": 0,
+          "warning": ""
+        },
+        "warning": "",
+        "sources": [
+          "星桥学堂数学课程卡（虚构教学案例） / 数学年卡的价格和权益"
+        ],
+        "trace": {
+          "vector_store": "qdrant",
+          "rerank_status": "skipped",
+          "rerank_calls": 0,
+          "query_cache": "hit"
+        }
+      },
+      "full_turns_preserved": true,
+      "summary_in_prompt": true,
+      "followup": "数学 价格 那半年卡呢？"
+    },
+    {
+      "total_saved": 98,
+      "tokens_before": 12116,
+      "tokens_after": 7485,
+      "turns_before": 69,
+      "turns_after": 45,
+      "summary": "用户喜欢通过生活中的例子学习数学，咨询了星桥数学年卡 SQ-M12（360元，365天，含月度答疑）、数学半年卡 SQ-M06（210元，180天，不含月度答疑）、数学体验卡 SQ-M01（9元，7天）、科学年卡 SQ-S12（320元，365天，含实验演示）和科学半年卡 SQ-S06（190元，180天，不含实验演示）。还询问了有效期起算、设备切换与同时播放限制、课程列表为空、离线续播、无声音排查、关闭字幕、重复观看等问题，以及菜园周长面积、分数、小数、水的变化、恐龙灭绝等课程内容。尚未决定购买哪张卡。",
+      "trigger": {
+        "question": "数学年卡多少钱？",
+        "query": "数学年卡多少钱？",
+        "answer": "数学年卡售价 360 元 [1]。",
+        "mode": "cloud",
+        "ms": 2691.92,
+        "memory": {
+          "recent_turns": 45,
+          "tokens": 7485,
+          "summarized": true,
+          "saved": 0,
+          "recalled": 1,
+          "warning": ""
+        },
+        "warning": "",
+        "sources": [
+          "星桥学堂数学课程卡（虚构教学案例） / 数学年卡的价格和权益"
+        ],
+        "trace": {
+          "vector_store": "qdrant",
+          "rerank_status": "skipped",
+          "rerank_calls": 0,
+          "query_cache": "hit"
+        }
+      },
+      "full_turns_preserved": true,
+      "summary_in_prompt": true,
+      "followup": "数学 价格 那半年卡呢？"
+    }
+  ],
+  "auto_extracted": [
+    "我喜欢通过生活中的例子学习数学"
+  ],
+  "saved": [
+    "我希望回答先给结论",
+    "我喜欢通过生活中的例子学习数学"
+  ],
+  "new_session": {
+    "result": {
+      "question": "数学半年卡多少钱？",
+      "query": "数学半年卡多少钱？",
+      "answer": "数学半年卡售价 **210 元** [1]。\n\n补充：商品编号 SQ-M06，自激活日起有效 180 天，可看数学录播课，不含月度答疑和纸质材料 [1]。",
+      "mode": "cloud",
+      "ms": 1902.57,
+      "memory": {
+        "recent_turns": 1,
+        "tokens": 74,
+        "summarized": false,
+        "saved": 0,
+        "recalled": 2,
+        "warning": ""
+      },
+      "warning": "",
+      "sources": [
+        "星桥学堂数学课程卡（虚构教学案例） / 数学半年卡的价格和权益"
+      ],
+      "trace": {
+        "vector_store": "qdrant",
+        "rerank_status": "skipped",
+        "rerank_calls": 0,
+        "query_cache": "miss"
+      }
+    },
+    "preference": true,
+    "style": true
+  },
+  "separate_browser": {
+    "result": {
+      "question": "数学半年卡多少钱？",
+      "query": "数学半年卡多少钱？",
+      "answer": "数学半年卡售价 210 元 [1]。该卡商品编号为 SQ-M06，自激活日起有效 180 天，可看数学录播课，不含月度答疑和纸质材料 [1]。",
+      "mode": "cloud",
+      "ms": 892.28,
+      "memory": {
+        "recent_turns": 1,
+        "tokens": 72,
+        "summarized": false,
+        "saved": 0,
+        "recalled": 0,
+        "warning": ""
+      },
+      "warning": "",
+      "sources": [
+        "星桥学堂数学课程卡（虚构教学案例） / 数学半年卡的价格和权益"
+      ],
+      "trace": {
+        "vector_store": "qdrant",
+        "rerank_status": "skipped",
+        "rerank_calls": 0,
+        "query_cache": "hit"
+      }
+    },
+    "preference": false,
+    "style": false,
+    "items": 0,
+    "turns_same_sid": 1,
+    "delete_foreign": 404
+  },
+  "still_present": 2,
+  "after_delete": {
+    "result": {
+      "question": "数学半年卡多少钱？",
+      "query": "数学半年卡多少钱？",
+      "answer": "数学半年卡售价 210 元 [1]。该卡商品编号为 SQ-M06，自激活日起有效 180 天，可看数学录播课，不含月度答疑和纸质材料 [1]。",
+      "mode": "cloud",
+      "ms": 1009.6,
+      "memory": {
+        "recent_turns": 1,
+        "tokens": 72,
+        "summarized": false,
+        "saved": 0,
+        "recalled": 0,
+        "warning": ""
+      },
+      "warning": "",
+      "sources": [
+        "星桥学堂数学课程卡（虚构教学案例） / 数学半年卡的价格和权益"
+      ],
+      "trace": {
+        "vector_store": "qdrant",
+        "rerank_status": "skipped",
+        "rerank_calls": 0,
+        "query_cache": "hit"
+      }
+    },
+    "preference": false,
+    "style": false,
+    "items": 0
+  }
+}

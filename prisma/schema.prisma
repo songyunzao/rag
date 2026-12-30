@@ -1,0 +1,16 @@
+// FastAPI 通过 PyMySQL 读写，只有 Prisma Migrate 负责变更表结构。
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Document {
+  // 保留 JSON 文件的导入次序和同分时的检索顺序。覆盖文档时不更换 ordinal。
+  ordinal BigInt  @id @default(autoincrement())
+  id      String  @unique @db.Char(24)
+  active  Boolean
+  access  String  @db.VarChar(6)
+  payload Json
+
+  @@map("documents")
+}

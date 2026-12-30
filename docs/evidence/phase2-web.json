@@ -1,0 +1,179 @@
+{
+  "time": "2026-12-24T07:11:27.026Z",
+  "engine": "Microsoft Edge headless (Playwright)",
+  "ok": true,
+  "checks": {
+    "desktop.defaults": true,
+    "desktop.cost_notice": true,
+    "desktop.switches": true,
+    "desktop.model": true,
+    "desktop.trace": true,
+    "desktop.answer": true,
+    "desktop.evidence": true,
+    "desktop.rendered": true,
+    "desktop.citation_click": true,
+    "desktop.detail": true,
+    "desktop.prompt": true,
+    "mobile.defaults": true,
+    "mobile.cost_notice": true,
+    "mobile.width": true,
+    "mobile.switches": true,
+    "mobile.generate_off": true,
+    "mobile.baselines": true,
+    "mobile.srt": true,
+    "mobile.trace": true,
+    "mobile.excerpt": true,
+    "mobile.dialog_width": true,
+    "mobile.detail": true
+  },
+  "errors": [],
+  "desktop": {
+    "viewport": {
+      "width": 1440,
+      "height": 1030
+    },
+    "payload": {
+      "question": "学习机买的数学半年卡，换到手机后我用哪个账号登录？账号没错，刷新过课程列表还空着，该找谁？",
+      "top_k": 3,
+      "method": "hybrid",
+      "generate": true,
+      "hierarchy": true,
+      "rewrite_llm": true,
+      "rerank": true
+    },
+    "answer": "结论：用购买时的同一个账号登录；刷新后课程列表仍为空，请联系课程客服核实开通情况。\n\n- 账号：数学半年卡支持在学习机与手机之间切换，两台设备须使用购买时的同一个账号登录 [1]。\n- 查看课程：在手机上打开“我的课程”，即可找到已购的数学课 [1]。\n- 列表为空：先确认当前登录账号与购买时一致，再进入“我的课程”刷新列表；若仍为空，请联系课程客服，由客服核实开通情况 [2]。\n- 续播：在原设备联网时退出播放器，等待学习进度同步，再用同一个账号在新设备打开“我的课程”，选择上次的课时并点击“继续学习” [3]。\n\n原文未提供课程客服的具体联系方式，也未说明个人订单的查询方式。",
+    "citations": [
+      1,
+      1,
+      2,
+      3
+    ],
+    "deltas": 172,
+    "done": {
+      "type": "done",
+      "mode": "cloud",
+      "warning": "",
+      "elapsed_ms": 2951.78
+    },
+    "method": "hybrid",
+    "query": "学习机买的数学半年卡，换到手机后我用哪个账号登录？账号没错，刷新过课程列表还空着，该找谁？",
+    "embedding": "text-embedding-v3",
+    "trace": {
+      "document_store": "mysql",
+      "query_cache": "hit",
+      "vector_store": "qdrant",
+      "indexed_points": 0,
+      "hierarchy": true,
+      "parents": 56,
+      "segments": 56,
+      "probes": [
+        "学习机买的数学半年卡，换到手机后我用哪个账号登录",
+        "账号没错，刷新过课程列表还空着，该找谁？",
+        "学习机数学半年卡换到手机后用哪个账号登录",
+        "学习机课程列表为空刷新无效找谁"
+      ],
+      "rewrite_status": "deepseek",
+      "rerank_status": "qwen3-rerank",
+      "rewrite_ms": 703.05,
+      "rerank_ms": 220.81,
+      "candidates": 4
+    },
+    "warning": "",
+    "sources": [
+      {
+        "id": "36f7e4997622fa29466e850b-1-1",
+        "name": "跨设备学习与播放规则.md",
+        "location": "第 2 节",
+        "score": 1.754435,
+        "rerank_score": 0.9361884855835038
+      },
+      {
+        "id": "ba7a978f2ca28a1457e7ee72-1-1",
+        "name": "课堂使用答疑.md",
+        "location": "第 2 节",
+        "score": 18.501449,
+        "rerank_score": 0.8917346687324619
+      },
+      {
+        "id": "36f7e4997622fa29466e850b-1-3",
+        "name": "跨设备学习与播放规则.md",
+        "location": "第 4 节",
+        "score": 1.517992,
+        "rerank_score": 0.7960065533180586
+      }
+    ]
+  },
+  "mobile": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "payload": {
+      "question": "想重听《水的变化》里冰有自己的形状、水会跟着容器变形那段，应该从几分几秒开始播放？",
+      "top_k": 3,
+      "generate": false,
+      "hierarchy": true,
+      "rewrite_llm": true,
+      "rerank": true
+    },
+    "hybrid": {
+      "method": "hybrid",
+      "query": "想重听《水的变化》里冰有自己的形状、水会跟着容器变形那段，应该从几分几秒开始播放？",
+      "embedding": "text-embedding-v3",
+      "trace": {
+        "document_store": "mysql",
+        "query_cache": "hit",
+        "vector_store": "qdrant",
+        "indexed_points": 0,
+        "hierarchy": true,
+        "parents": 56,
+        "segments": 56,
+        "probes": [
+          "想重听《水的变化》里冰有自己的形状、水会跟着容器变形那段，应该从 开始播放？"
+        ],
+        "rewrite_status": "rules",
+        "rerank_status": "skipped",
+        "rewrite_ms": 0.91,
+        "rerank_ms": 0,
+        "candidates": 1
+      },
+      "warning": "",
+      "sources": [
+        {
+          "id": "2d2b82e39a6e82c95ee26c4f-1-1",
+          "name": "科学第二课 水的变化.srt",
+          "location": "00:00:42,000 → 00:01:09,000",
+          "score": 22.436452
+        }
+      ]
+    },
+    "others": [
+      {
+        "method": "bm25",
+        "query": "想重听《水的变化》里冰有自己的形状、水会跟着容器变形那段，应该从几分几秒开始播放？",
+        "embedding": "关键词",
+        "trace": {
+          "document_store": "mysql",
+          "query_cache": "bypass",
+          "vector_store": "none",
+          "indexed_points": 0
+        },
+        "warning": "",
+        "sources": []
+      },
+      {
+        "method": "vector",
+        "query": "想重听《水的变化》里冰有自己的形状、水会跟着容器变形那段，应该从几分几秒开始播放？",
+        "embedding": "text-embedding-v3",
+        "trace": {
+          "document_store": "mysql",
+          "query_cache": "hit",
+          "vector_store": "qdrant",
+          "indexed_points": 0
+        },
+        "warning": "",
+        "sources": []
+      }
+    ]
+  }
+}

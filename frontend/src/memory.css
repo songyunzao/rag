@@ -1,0 +1,121 @@
+/* 侧栏保留原来的列表滚动区域，筛选框始终可见。 */
+.historyTop.chatHistoryHeading{padding:18px 11px 12px;margin-top:18px}
+.chatSearch{
+  display:flex;align-items:center;gap:8px;min-height:36px;padding:0 10px;
+  border-radius:10px;margin-bottom:9px;background:#ffffff09;border:1px solid #ffffff24;color:#acc8bd;
+}
+.chatSearch:focus-within{border-color:#9fc9b4;background:#ffffff11}
+.chatSearch input{width:100%;min-width:0;background:transparent;border:none;padding:7px 0;font-size:13px;color:white;outline:none}
+.chatSearch input::placeholder{color:#abc5b9}
+.chatSearch button{min-width:24px;min-height:30px}
+.chatSearch svg.lucide{width:15px;height:15px}
+.history.chatHistory{grid-template-columns:minmax(0,1fr);gap:3px;margin-bottom:10px}
+.chatRow{display:flex;align-items:center;border-radius:10px;background:transparent}
+.chatRow:hover,.chatRow:focus-within{background:#ffffff0c}
+.chatRow .chatOpen{min-width:0;flex:1;padding:10px 0 10px 11px;gap:9px}
+.chatRow .chatOpen:hover{background:none}
+.chatRow .chatMore{flex:none;justify-content:center;color:#adc5bc;padding:0;width:32px;height:32px;margin:2px;border-radius:8px}
+.chatRow .chatMore:hover{background:#ffffff14}
+.chatRow .chatMore svg.lucide{width:17px;height:17px}
+.chatRow button:focus-visible{outline-offset:-2px}
+dialog:has(.chatManage){width:min(420px,94vw)}
+.chatManage{font-size:14px}
+.chatManage input{margin:8px 0 4px}
+.chatManage .chatManageActions{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:22px}
+.chatManageActions .memForget{margin-right:auto}
+.chatManageActions .primary,.chatManageActions .subtle{padding:10px 16px;font-size:14px}
+.chatManageActions .chatDanger{background:#ac462c}
+.chatManageActions .chatDanger:hover{background:#8c371e}
+
+/* 输入区和管理面板共用一条刻度；标记固定在服务端压缩阈值 80%。 */
+.memMeter{
+  display:block;position:relative;height:7px;border-radius:8px;
+  --track:#d7e5dc;--fill:#388065;--threshold:#9a5e21;background:var(--track);
+}
+.memMeter>span{display:block;height:100%;border-radius:inherit;background:var(--fill)}
+.memMeter::after{content:"";position:absolute;left:80%;inset-block:-2px;width:2px;background:var(--threshold);border-radius:2px}
+.memMeter.memDue>span{background:var(--threshold)}
+.memoryBar{
+  display:flex;align-items:center;gap:10px;width:fit-content;max-width:100%;margin:0 auto 6px 0;
+  color:#536d61;font-size:12px;padding:7px 10px;border-radius:9px;font-variant-numeric:tabular-nums;
+}
+.memoryBar:hover:not(:disabled){background:#e8f0e7;color:var(--green)}
+.memoryBar svg.lucide{width:15px;height:15px}
+.memoryBarTitle,.memoryBar>svg:first-child{color:var(--green);font-weight:600}
+.memoryBar .memMeter{width:84px;min-width:28px;height:5px}
+.memoryBarExtra{margin-left:2px;padding-left:10px;border-left:1px solid #cbd9cf}
+
+/* 记忆管理依赖原生 dialog，所有样式限于本面板。 */
+dialog:has(.memoryView){overscroll-behavior:contain;max-height:90dvh}
+dialog:has(.memoryView)>section{padding-top:0}
+dialog:has(.memoryView) .spread{position:sticky;top:0;z-index:1;background:#fff;margin:0;padding:20px 0 8px}
+.memoryView{font-size:13px;color:#50675f;overflow-wrap:anywhere}
+.memoryPanel.memoryView p{font-size:13px;margin:7px 0 0;line-height:1.68;color:inherit}
+.memoryView p.warn{color:#924f1e}
+.memoryView .memRow{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap}
+.memoryView h3{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:650;color:#193f34;line-height:1.65}
+.memoryView h3 svg{color:#297654}
+.memoryView .memLifetime{margin-bottom:12px}
+.memLifetime>span{display:flex;gap:6px;align-items:center;color:#54695f}
+.memLifetime>span svg.lucide{height:14px;width:14px}
+.memConfirm,.memForget{font-size:13px;flex:none}
+.memForget{padding:7px 9px;gap:5px;border-radius:8px;color:#964327}
+.memForget:hover:not(:disabled){background:#fff0de}
+.memForget svg.lucide{height:15px;width:15px}
+.memConfirm .memForget{background:#fff1e6}
+.memoryView .memBudget{
+  padding:16px 19px;border-radius:15px;background:linear-gradient(115deg,#154336,#205649);
+  color:#d6eada;font-size:12px;font-variant-numeric:tabular-nums;
+}
+.memBudget h3,.memoryView .memBudget h3 svg{color:#f3fff1}
+.memAmount{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin:8px 0 11px;font-size:14px;color:#dcece0}
+.memAmount strong{font-weight:650;font-size:26px;letter-spacing:-.5px;color:white}
+.memBudget .memMeter{--track:#ffffff30;--fill:#bce7bd;--threshold:#ffc885}
+.memLegend{margin-top:9px}
+.memLegend>span:last-child{color:#ffdcac}
+.memoryPanel .memBudget p{font-size:12px;color:#c6ddd0}
+.memTurns{margin-top:8px}
+.memTurns summary{
+  display:flex;align-items:center;justify-content:space-between;color:var(--green);cursor:pointer;
+  list-style:none;padding:7px 4px;border-radius:8px;
+}
+.memTurns summary::-webkit-details-marker{display:none}
+.memTurns summary:hover{background:#f4f8f4}
+.memTurns summary svg.lucide{width:16px;height:16px}
+.memTurns[open] summary svg{transform:rotate(90deg)}
+.memTurns ol{margin:4px 0 0;padding:0 16px;list-style:none;background:#f4f7f3;border-radius:12px;max-height:32dvh;overflow:auto}
+.memTurns li{white-space:pre-wrap;line-height:1.65;padding:12px 0}
+.memTurns li+li{border-top:1px solid var(--line)}
+.memTurns li b{color:#294e43}
+.memSummary,.memEmpty{border:1px solid #e5e7d9;background:#faf9f1;border-radius:13px;padding:13px 16px;margin-top:9px}
+.memoryView .memSummary h3 svg,.memoryView .memEmpty h3 svg{color:#b56e35}
+.memSummary .memRow span{font-size:12px;color:#785339}
+.memoryPanel .memSummary .memText{white-space:pre-wrap;color:#364b3b;max-height:27dvh;overflow:auto}
+.memLong{margin-top:16px}
+.memLong h3 span{font-size:12px;font-weight:500;border-radius:15px;padding:1px 8px;background:#e9f3ea;color:#2e634e}
+.memoryView .memoryEntry{margin-top:10px;padding:12px 13px;background:#f4f8f4;border-radius:11px;border:none}
+.memoryView .memoryEntry small{color:#33674d}
+.memoryView .memoryEntry p{color:#1f4033;font-size:14px;margin:3px 0 0}
+.memLongEmpty{padding:12px 14px;background:#f5f8f5;border-radius:12px;line-height:1.7;margin-top:10px}
+.memLongEmpty small{display:block;color:var(--green);font-size:13px}
+.memoryView .memoryNote{margin-top:16px;color:#617266;border-top:1px solid var(--line);padding-top:11px}
+@media(max-width:660px){
+  .memoryBar{width:100%;gap:7px;padding:5px 3px}
+  .memoryBarExtra{display:none}
+  .memoryBar .memMeter{flex:1;width:auto}
+  .memoryView .memBudget{padding:14px}
+  .memoryView .memLifetime{font-size:12px}
+  .memoryView .memLifetime>span{flex:1;min-width:146px;line-height:1.5}
+  .memoryView .memSummary,.memoryView .memEmpty{padding:12px}
+  .memoryView .memRow h3{font-size:15px}
+  .memoryView .memRow{gap:4px 7px}
+  .memoryView .memoryEntry{gap:4px}
+  .memoryView .memForget{padding:7px 4px}
+  .memoryView .memLegend>span:first-child{display:none}
+  .memoryView .memLegend{justify-content:flex-end}
+  .memoryView .memConfirm{gap:7px}
+  .memoryView .memConfirm .memForget{padding:7px}
+  .memAmount{margin-top:6px}
+  .memAmount strong{font-size:23px}
+  .chatRow .chatMore{width:36px;height:36px}
+}

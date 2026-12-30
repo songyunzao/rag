@@ -1,0 +1,58 @@
+/* 每轮的追踪记录和原文、提示词共用一套查看器。窄屏仅调整布局，不隐藏关键状态。 */
+dialog:has(.traceTabs){width:min(738px,95vw);max-height:90dvh;scrollbar-gutter:stable;overscroll-behavior:contain}
+dialog:has(.traceTabs)>section{padding:0 26px 24px}
+dialog:has(.traceTabs)>section>.spread{margin:0;position:sticky;top:0;z-index:2;height:64px;background:white}
+.traceTabs{position:sticky;top:64px;background:white;z-index:2;gap:26px}
+.traceTabs button{white-space:nowrap;color:#63756e;padding:6px 0 12px}
+.traceTabs .chosen{font-weight:600}
+.flow{font-size:14px;line-height:1.55;font-variant-numeric:tabular-nums}
+.flowHead{background:#f4f8f5;padding:15px 18px;border:1px solid #e0eae3;border-radius:14px}
+.flowTotal,.durationKey,.flowName,.routes>div>div,.durationKey span{display:flex;align-items:center;gap:6px}
+.flowTotal{font-size:13px;color:#43645a;flex-wrap:wrap}
+.flowTotal strong{font-size:21px;color:#143c34;letter-spacing:-.5px;margin-left:4px}
+.flowTotal span{margin-left:auto}
+.durationBar{height:7px;border-radius:10px;display:flex;overflow:hidden;background:#e0e8e3;margin:9px 0 11px;gap:1px}
+.durationKey{flex-wrap:wrap;gap:5px 17px;font-size:12px;color:#5f746c}
+.durationKey b{font-weight:550;color:#293e39}
+.durationKey i{height:8px;width:8px;border-radius:2px}
+.flowSteps{list-style:none;margin:20px 3px 12px;padding:0}
+.flowStep{position:relative;display:flex;align-items:flex-start;gap:13px;min-height:47px}
+.flowStep:not(:last-child):before{content:'';position:absolute;top:31px;bottom:0;left:15px;border-left:1.5px solid #d0e4d9}
+.flowIcon{display:grid;place-items:center;width:31px;height:31px;border-radius:50%;background:#e7f4ea;color:#16765a;flex:none}
+.flowIcon svg.lucide,.routes svg.lucide{width:16px;height:16px;stroke-width:2}
+.flowBody{flex:1;min-width:0;padding-bottom:14px}
+.flowName{min-height:31px;gap:7px;flex-wrap:wrap}
+.flowName b{font-weight:600}
+.flowName span{font-size:12px;padding:2px 7px;color:#26745d;background:#f0f7f1;border-radius:6px}
+.flowName time,.routes time{color:#47665d;margin-left:auto;font-size:12px}
+.flowInfo{color:#5e726a;font-size:13px;line-height:1.65}
+.flowInfo:empty{display:none}
+.flowPrior{color:#738980;font-size:12px}
+.flowStep.off .flowIcon,.flowStep.off .flowName span{color:#6e7a76;background:#f3f5f4}
+.flowStep.off b{color:#687772;font-weight:450}
+.flowStep.warn{padding:0;background:none;font-size:14px;color:#82420e}
+.flowStep.warn .flowIcon,.flowStep.warn .flowName span{color:#9c591f;background:#fff1dc}
+.routes{display:flex;gap:12px;margin-top:5px}
+.routes>div{flex:1;min-width:0;padding:10px 14px;border-radius:11px;display:flex;flex-wrap:wrap;align-items:center;gap:3px 8px}
+.routes>div>div{width:100%;font-weight:550;font-size:13px}
+.routes strong{font-size:16px;letter-spacing:-.3px}
+.keywordRoute{background:#edf5ef;color:#1c6d50}
+.vectorRoute{background:#edf3fa;color:#435f8c}
+.routes time{color:inherit}
+@media(max-width:600px){
+  dialog:has(.traceTabs)>section{padding:0 14px 18px}
+  .traceTabs{justify-content:space-between;gap:5px;margin-bottom:12px}
+  .traceTabs button{font-size:13px}
+  .flowHead{padding:10px}
+  .flowTotal strong{font-size:17px}
+  .flowTotal span{font-size:12px}
+  .flowStep{gap:8px}
+  .flowSteps{margin:14px 0}
+  .flowName{gap:4px}
+  .flowName b{font-size:13px}
+  .flowName span{padding:2px 4px;font-size:11px}
+  .routes{gap:6px}
+  .routes>div{padding:8px;gap:3px}
+  .routes>div>div,.routes time{font-size:11px}
+  .routes strong{font-size:13px}
+}

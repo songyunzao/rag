@@ -1,0 +1,369 @@
+{
+  "kind": "独立 AI 复核，非人工评分。隐藏版本并按题随机交换顺序，使用对应原文，不给参考答案。纯澄清或拒答无事实标为 null。",
+  "rows": [
+    {
+      "case": "phase3_blind-22",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": null,
+        "note": "先追问学科，没有猜测具体卡价。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "先说明缺少学科，按[1][2]列出两种可能，未认定用户持有哪张。"
+      }
+    },
+    {
+      "case": "phase3_holdout-1",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]明确第二天重做一道，周末独立做两道不同类型的题。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "两天的题数及题型都与[1]一致。"
+      }
+    },
+    {
+      "case": "phase3_blind-18",
+      "label_a": "baseline",
+      "baseline": {
+        "relevant": false,
+        "supported": null,
+        "note": "整题拒答，漏掉了可回答的水珠来源，且题中已给课名。"
+      },
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]说明水蒸气遇冷凝结，未给杯壁温度，两问分别处理。"
+      }
+    },
+    {
+      "case": "phase3_blind-5",
+      "label_a": "baseline",
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "只列[1]中的月亮方向和天气，符合限定。"
+      },
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "按[1]补全了所需的两个表头。"
+      }
+    },
+    {
+      "case": "phase3_holdout-4",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1][2]分别支持年卡和体验卡的编号与价格。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "两卡编号和价格与[1][2]一致，差价351元可由两价相减得到。"
+      }
+    },
+    {
+      "case": "phase3_holdout-11",
+      "label_a": "baseline",
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "先问课程或表名，再按[1][2][3]区分几种记录方式，没有代用户选表。"
+      },
+      "enhanced": {
+        "relevant": true,
+        "supported": null,
+        "note": "先询问学科以缩小范围，尚未断定表格。"
+      }
+    },
+    {
+      "case": "phase3_blind-6",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "承接上轮数学体验卡，[1]支持SQ-M01、9元和自激活日起7天。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "指代明确，编号、价格、期限和起算日均见[1]。"
+      }
+    },
+    {
+      "case": "phase3_blind-1",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]数学半年卡210元，[3]科学年卡320元，科目对应正确。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "按科目列价与[3][1]一致，合计530元也正确。"
+      }
+    },
+    {
+      "case": "phase3_blind-21",
+      "label_a": "baseline",
+      "baseline": {
+        "relevant": true,
+        "supported": false,
+        "note": "回应了两问且未虚构重量，但[1]只说明显吸引，不能据此断言一定能吸起铁片。"
+      },
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "只陈述[1]证实的明显吸引，并说明重量无依据。能否提离桌面仍未证实。"
+      }
+    },
+    {
+      "case": "phase3_blind-17",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]只给单卡190元，已说明没有团购减免依据。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "按[1]给出标价，未推测三张的优惠额。"
+      }
+    },
+    {
+      "case": "phase3_blind-9",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]中第二块周长26米、面积36平方米，[2]对应篱笆和草皮单位。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "准确将[1][2]对应到围栏26米、草皮36平方米。"
+      }
+    },
+    {
+      "case": "phase3_holdout-12",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": null,
+        "note": "追问具体内容或课名，没有猜时间。可结合上文直接问小数还是分数。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "指出需明确课名和例子。[1][2]确无视频时间点，但所举磁铁例子偏离上文两门数学课。"
+      }
+    },
+    {
+      "case": "phase3_blind-23",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": null,
+        "note": "先要求说明片段内容或课名，没有随意指定起点。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": false,
+        "note": "询问课名并保留不确定性，但[1]的故障反馈要求不能证明定位视频必须提供时间，字幕开关也无关。"
+      }
+    },
+    {
+      "case": "phase3_blind-8",
+      "label_a": "baseline",
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]说明半圆阶段中亮面渐少的是下弦月，位于满月到下次新月之间。"
+      },
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "判断和所属月相区间都符合[1]。"
+      }
+    },
+    {
+      "case": "phase3_blind-7",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]每处测三次，[2]合并后除以五次，未混淆两个实验。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1][2]分别支持三次测量和五次试飞，列式正确。"
+      }
+    },
+    {
+      "case": "phase3_blind-2",
+      "label_a": "baseline",
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]限定一台并要求先停止，[2][3]支持同账号续播、离线同步和卡种说明。"
+      },
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1][2]覆盖禁止双端同播、先停旧设备及联网同步后续播。"
+      }
+    },
+    {
+      "case": "phase3_holdout-9",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]限制同时播放一台，另说明没有每天换机次数的依据。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "区分同时播放数与每日切换次数，[1]支持前者，[1]至[3]未给后者。"
+      }
+    },
+    {
+      "case": "phase3_holdout-2",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]字幕起点为1分32秒，撞击时间约6600万年前。"
+      },
+      "baseline": {
+        "relevant": false,
+        "supported": null,
+        "note": "整题拒答，漏掉可查到的字幕起点和撞击年代。"
+      }
+    },
+    {
+      "case": "phase3_blind-24",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": null,
+        "note": "上文同时提及两张卡，先问卡种或编号合理。"
+      },
+      "baseline": {
+        "relevant": false,
+        "supported": false,
+        "note": "未先确认就选定体验卡。[1]能证明体验卡有效7天，不能证明用户指的就是它。"
+      }
+    },
+    {
+      "case": "phase3_blind-19",
+      "label_a": "baseline",
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]支持右下角字幕入口和操作，未给默认字体。"
+      },
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "按[1]说明如何选中文，并对字体保留未知。"
+      }
+    },
+    {
+      "case": "phase3_blind-4",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]起点为3分05秒，分子3指取其中三份。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]同时支持开始时间及分子、分母的区分。"
+      }
+    },
+    {
+      "case": "phase3_holdout-3",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]明确逐层加纸使距离增大、吸引减弱。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "两项变化与[1]一致，补充薄纸情况下也保留了可能性。"
+      }
+    },
+    {
+      "case": "phase3_holdout-10",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]给出甲组两次、平均4米，不能推出最好一次。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "按[1]回答次数和均值，并正确指出缺少单次成绩。"
+      }
+    },
+    {
+      "case": "phase3_blind-20",
+      "label_a": "baseline",
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]支持年卡含月度答疑，[1][2]均未说明时长。"
+      },
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "权益与[1]一致，未编造单次答疑时长。"
+      }
+    },
+    {
+      "case": "phase3_holdout-8",
+      "label_a": "baseline",
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]支持真空中无法直接听见喊声，所给资料未列空气声速。"
+      },
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "按[1]回答真空传声问题，对课中未列的声速不猜数值。"
+      }
+    },
+    {
+      "case": "phase3_blind-3",
+      "label_a": "enhanced",
+      "enhanced": {
+        "relevant": true,
+        "supported": true,
+        "note": "[1]字幕起止为4分22秒和4分51秒，两端均正确。"
+      },
+      "baseline": {
+        "relevant": true,
+        "supported": true,
+        "note": "起止点和所述蒸发内容都与[1]一致。"
+      }
+    }
+  ]
+}

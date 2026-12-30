@@ -1,0 +1,441 @@
+{
+  "groups": {
+    "all": {
+      "total": 121,
+      "answerable": 104,
+      "multi": 34,
+      "stages": {
+        "baseline": {
+          "hit1": 95,
+          "full2": 92,
+          "full3": 99,
+          "full5": 100,
+          "recall3": 0.96154,
+          "empty": 10
+        },
+        "split": {
+          "hit1": 95,
+          "full2": 94,
+          "full3": 99,
+          "full5": 100,
+          "recall3": 0.96154,
+          "empty": 10
+        },
+        "rules": {
+          "hit1": 97,
+          "full2": 95,
+          "full3": 102,
+          "full5": 104,
+          "recall3": 0.99038,
+          "empty": 10
+        },
+        "rewrite": {
+          "hit1": 97,
+          "full2": 98,
+          "full3": 104,
+          "full5": 104,
+          "recall3": 1.0,
+          "empty": 10
+        },
+        "rerank": {
+          "hit1": 100,
+          "full2": 95,
+          "full3": 104,
+          "full5": 104,
+          "recall3": 1.0,
+          "empty": 10
+        }
+      }
+    },
+    "new": {
+      "total": 33,
+      "answerable": 30,
+      "multi": 17,
+      "stages": {
+        "baseline": {
+          "hit1": 27,
+          "full2": 23,
+          "full3": 28,
+          "full5": 29,
+          "recall3": 0.95,
+          "empty": 0
+        },
+        "split": {
+          "hit1": 27,
+          "full2": 25,
+          "full3": 28,
+          "full5": 29,
+          "recall3": 0.95,
+          "empty": 0
+        },
+        "rules": {
+          "hit1": 28,
+          "full2": 25,
+          "full3": 28,
+          "full5": 30,
+          "recall3": 0.96667,
+          "empty": 0
+        },
+        "rewrite": {
+          "hit1": 28,
+          "full2": 28,
+          "full3": 30,
+          "full5": 30,
+          "recall3": 1.0,
+          "empty": 0
+        },
+        "rerank": {
+          "hit1": 28,
+          "full2": 25,
+          "full3": 30,
+          "full5": 30,
+          "recall3": 1.0,
+          "empty": 0
+        }
+      }
+    },
+    "cases": {
+      "total": 48,
+      "answerable": 43,
+      "multi": 5,
+      "stages": {
+        "baseline": {
+          "hit1": 43,
+          "full2": 43,
+          "full3": 43,
+          "full5": 43,
+          "recall3": 1.0,
+          "empty": 5
+        },
+        "split": {
+          "hit1": 43,
+          "full2": 43,
+          "full3": 43,
+          "full5": 43,
+          "recall3": 1.0,
+          "empty": 5
+        },
+        "rules": {
+          "hit1": 43,
+          "full2": 43,
+          "full3": 43,
+          "full5": 43,
+          "recall3": 1.0,
+          "empty": 5
+        },
+        "rewrite": {
+          "hit1": 43,
+          "full2": 43,
+          "full3": 43,
+          "full5": 43,
+          "recall3": 1.0,
+          "empty": 5
+        },
+        "rerank": {
+          "hit1": 41,
+          "full2": 40,
+          "full3": 43,
+          "full5": 43,
+          "recall3": 1.0,
+          "empty": 5
+        }
+      }
+    },
+    "holdout": {
+      "total": 20,
+      "answerable": 15,
+      "multi": 5,
+      "stages": {
+        "baseline": {
+          "hit1": 12,
+          "full2": 15,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 5
+        },
+        "split": {
+          "hit1": 12,
+          "full2": 15,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 5
+        },
+        "rules": {
+          "hit1": 12,
+          "full2": 14,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 5
+        },
+        "rewrite": {
+          "hit1": 12,
+          "full2": 14,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 5
+        },
+        "rerank": {
+          "hit1": 15,
+          "full2": 15,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 5
+        }
+      }
+    },
+    "fresh": {
+      "total": 20,
+      "answerable": 16,
+      "multi": 7,
+      "stages": {
+        "baseline": {
+          "hit1": 13,
+          "full2": 11,
+          "full3": 13,
+          "full5": 13,
+          "recall3": 0.84375,
+          "empty": 0
+        },
+        "split": {
+          "hit1": 13,
+          "full2": 11,
+          "full3": 13,
+          "full5": 13,
+          "recall3": 0.84375,
+          "empty": 0
+        },
+        "rules": {
+          "hit1": 14,
+          "full2": 13,
+          "full3": 16,
+          "full5": 16,
+          "recall3": 1.0,
+          "empty": 0
+        },
+        "rewrite": {
+          "hit1": 14,
+          "full2": 13,
+          "full3": 16,
+          "full5": 16,
+          "recall3": 1.0,
+          "empty": 0
+        },
+        "rerank": {
+          "hit1": 16,
+          "full2": 15,
+          "full3": 16,
+          "full5": 16,
+          "recall3": 1.0,
+          "empty": 0
+        }
+      }
+    },
+    "phase2_blind": {
+      "total": 18,
+      "answerable": 15,
+      "multi": 8,
+      "stages": {
+        "baseline": {
+          "hit1": 12,
+          "full2": 11,
+          "full3": 13,
+          "full5": 14,
+          "recall3": 0.9,
+          "empty": 0
+        },
+        "split": {
+          "hit1": 12,
+          "full2": 11,
+          "full3": 13,
+          "full5": 14,
+          "recall3": 0.9,
+          "empty": 0
+        },
+        "rules": {
+          "hit1": 13,
+          "full2": 12,
+          "full3": 14,
+          "full5": 15,
+          "recall3": 0.96667,
+          "empty": 0
+        },
+        "rewrite": {
+          "hit1": 13,
+          "full2": 13,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 0
+        },
+        "rerank": {
+          "hit1": 13,
+          "full2": 13,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 0
+        }
+      }
+    },
+    "phase2_long": {
+      "total": 15,
+      "answerable": 15,
+      "multi": 9,
+      "stages": {
+        "baseline": {
+          "hit1": 15,
+          "full2": 12,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 0
+        },
+        "split": {
+          "hit1": 15,
+          "full2": 14,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 0
+        },
+        "rules": {
+          "hit1": 15,
+          "full2": 13,
+          "full3": 14,
+          "full5": 15,
+          "recall3": 0.96667,
+          "empty": 0
+        },
+        "rewrite": {
+          "hit1": 15,
+          "full2": 15,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 0
+        },
+        "rerank": {
+          "hit1": 15,
+          "full2": 12,
+          "full3": 15,
+          "full5": 15,
+          "recall3": 1.0,
+          "empty": 0
+        }
+      }
+    }
+  },
+  "changes": {
+    "split": {
+      "gain1": [],
+      "loss1": [],
+      "gain2": [
+        "phase2_long-3",
+        "phase2_long-4"
+      ],
+      "loss2": [],
+      "gain3": [],
+      "loss3": []
+    },
+    "rules": {
+      "gain1": [
+        "fresh-10",
+        "phase2_blind-7"
+      ],
+      "loss1": [],
+      "gain2": [
+        "fresh-6",
+        "fresh-7",
+        "fresh-10",
+        "phase2_blind-7"
+      ],
+      "loss2": [
+        "holdout-7",
+        "fresh-9",
+        "phase2_long-4"
+      ],
+      "gain3": [
+        "fresh-6",
+        "fresh-7",
+        "fresh-10",
+        "phase2_blind-7"
+      ],
+      "loss3": [
+        "phase2_long-4"
+      ]
+    },
+    "rewrite": {
+      "gain1": [],
+      "loss1": [],
+      "gain2": [
+        "holdout-7",
+        "phase2_blind-2",
+        "phase2_long-4",
+        "phase2_long-15"
+      ],
+      "loss2": [
+        "holdout-13"
+      ],
+      "gain3": [
+        "phase2_blind-2",
+        "phase2_long-4"
+      ],
+      "loss3": []
+    },
+    "rerank": {
+      "gain1": [
+        "holdout-3",
+        "holdout-6",
+        "holdout-8",
+        "fresh-7",
+        "fresh-11",
+        "phase2_blind-3"
+      ],
+      "loss1": [
+        "cases-6",
+        "cases-40",
+        "phase2_blind-9"
+      ],
+      "gain2": [
+        "holdout-13",
+        "fresh-9",
+        "fresh-11",
+        "phase2_blind-3"
+      ],
+      "loss2": [
+        "cases-6",
+        "cases-10",
+        "cases-40",
+        "phase2_blind-2",
+        "phase2_long-6",
+        "phase2_long-14",
+        "phase2_long-15"
+      ],
+      "gain3": [],
+      "loss3": []
+    }
+  },
+  "latency": {
+    "rewrite": {
+      "n": 58,
+      "median_ms": 650.2,
+      "p95_ms": 932.91
+    },
+    "rerank": {
+      "n": 89,
+      "median_ms": 236.73,
+      "p95_ms": 314.46
+    }
+  },
+  "degraded": [
+    "holdout-9",
+    "holdout-15",
+    "fresh-4",
+    "fresh-16"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "documents": 15,
+  "results": [
+    {
+      "question": "数学年卡多少钱？",
+      "query": "数学年卡多少钱？",
+      "mode": "cloud",
+      "elapsed_ms": 3092.59,
+      "sources": [
+        "数学课程卡.md"
+      ],
+      "trace": {
+        "rule_ms": 0.03,
+        "document_store": "mysql",
+        "query_cache": "hit",
+        "vector_store": "qdrant",
+        "indexed_points": 0,
+        "embedding_ms": 1.27,
+        "vector_ms": 5.77,
+        "keyword_ms": 0.1,
+        "keyword_hits": 20,
+        "vector_hits": 20,
+        "fusion_ms": 0.25,
+        "fusion_hits": 1,
+        "hierarchy": true,
+        "parents": 56,
+        "segments": 56,
+        "probes": [],
+        "rewrite_status": "off",
+        "rerank_status": "skipped",
+        "rewrite_ms": 0,
+        "rerank_ms": 0,
+        "candidates": 1,
+        "rerank_cache": "bypass",
+        "rerank_calls": 0,
+        "parent_ms": 13.99,
+        "parent_rows": 1,
+        "memory_ms": 6.31,
+        "prompt_ms": 3.88
+      },
+      "memory": {
+        "recent_turns": 40,
+        "tokens": 7263,
+        "summarized": true,
+        "saved": 1,
+        "recalled": 0,
+        "warning": "",
+        "budget": 15000,
+        "read_ms": 1.17,
+        "summary_count": 1,
+        "compressed_tokens": 4920,
+        "compression_ms": 2285.65
+      },
+      "generation_ms": 711.68,
+      "compressing_event": true
+    },
+    {
+      "question": "数学半年卡包含月度答疑吗？",
+      "query": "数学半年卡包含月度答疑吗？",
+      "mode": "cloud",
+      "elapsed_ms": 1162.28,
+      "sources": [
+        "数学课程卡.md"
+      ],
+      "trace": {
+        "rule_ms": 0,
+        "document_store": "mysql",
+        "query_cache": "hit",
+        "vector_store": "qdrant",
+        "indexed_points": 0,
+        "embedding_ms": 1.09,
+        "vector_ms": 5.94,
+        "keyword_ms": 0.15,
+        "keyword_hits": 20,
+        "vector_hits": 20,
+        "fusion_ms": 0.11,
+        "fusion_hits": 1,
+        "hierarchy": true,
+        "parents": 56,
+        "segments": 56,
+        "probes": [],
+        "rewrite_status": "off",
+        "rerank_status": "skipped",
+        "rewrite_ms": 0,
+        "rerank_ms": 0,
+        "candidates": 1,
+        "rerank_cache": "bypass",
+        "rerank_calls": 0,
+        "parent_ms": 12.31,
+        "parent_rows": 1,
+        "memory_ms": 5.17,
+        "prompt_ms": 0.26
+      },
+      "memory": {
+        "recent_turns": 1,
+        "tokens": 107,
+        "summarized": false,
+        "saved": 0,
+        "recalled": 1,
+        "warning": "",
+        "budget": 15000,
+        "read_ms": 0.63,
+        "summary_count": 0,
+        "compressed_tokens": 0,
+        "compression_ms": null
+      },
+      "generation_ms": 1062.37,
+      "compressing_event": false
+    }
+  ],
+  "before_summary": {
+    "tokens": 12116,
+    "turns": 68
+  },
+  "summary_length": 281,
+  "other_session_status": 404
+}

@@ -1,0 +1,47 @@
+# 单独的验收环境，不挂载真实 .env、storage，不映射端口。
+name: edumind-qa
+services:
+  credentials:
+    extends: {file: compose.yaml, service: credentials}
+  mysql:
+    extends: {file: compose.yaml, service: mysql}
+  migrate:
+    extends: {file: compose.yaml, service: migrate}
+  redis:
+    extends: {file: compose.yaml, service: redis}
+  qdrant:
+    extends: {file: compose.yaml, service: qdrant}
+  check:
+    image: edumind:local
+    build: .
+    networks: [data]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+      qdrant: {condition: service_healthy}
+    read_only: true
+    environment:
+      PROJECT: "${COMPOSE_PROJECT_NAME}"
+    tmpfs: [/tmp]
+    volumes:
+      - db_app:/run/edumind:ro
+      - ./tests:/app/tests:ro
+    healthcheck:
+      disable: true
+    entrypoint:
+      - sh
+      - -ec
+      - |
+        test "$${PROJECT}" = "edumind-qa"
+        export EDUMIND_TEST_STACK=1
+        exec python -m pytest -p no:cacheprovider -q --tb=short "$$@"
+      - check
+    command: ["tests"]
+networks:
+  data:
+    internal: true
+volumes:
+  db_data:
+  db_root:
+  db_app:
+  vector_data:
